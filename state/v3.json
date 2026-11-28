@@ -1,20 +1,20 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-11-28T20:56:41.755670+00:00",
-  "generation": 10427,
-  "focus": "The World as Will and Idea (Vol. 1 of 3)",
-  "last_action": "connect",
+  "timestamp": "2026-11-28T21:00:33.485353+00:00",
+  "generation": 10428,
+  "focus": "The Nature of Man: Studies in Optimistic Philosophy",
+  "last_action": "evolve",
   "last_action_success": true,
-  "last_action_detail": "Formed tentative analogy",
-  "last_provider": "gemini",
+  "last_action_detail": "{\"accepted\": true, \"title\": \"Repair SemanticLearner observation truncation and safely complete journal append\", \"summary\": \"Fixes a truncated block in src/ubique/v3/semantics.py where the fallback self-directed exploratory question append was incomplete, ensuring robust observation returns and continuous journaling.\", \"branch\": \"main\", \"pr_url\": null, \"commit_sha\": \"42d609b34731e6f83863cba9f1485e6",
+  "last_provider": null,
   "last_provider_generation": 10427,
   "last_search_generation": 8901,
   "cortex": {
     "nodes": 16431,
     "synapses": 135498,
     "active": 120,
-    "archived_synapses": 62812
+    "archived_synapses": 62882
   },
   "memory": {
     "episodes": 6952,
@@ -35,7 +35,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 67132,
+    "events": 67138,
     "segments": 2328,
     "compressed_snapshot": true,
     "snapshot_events": 67018
@@ -87,17 +87,17 @@
       "node_id": "concept:0e7519a5980a644d51c0",
       "label": "denominator",
       "activation": 0.46,
-      "novelty": 0.8474576271186441,
+      "novelty": 0.8163265306122448,
       "conflict": 0,
-      "score": 0.8080135593220339
+      "score": 0.7996081632653061
     },
     {
       "node_id": "concept:9f21fddf4981a964fce5",
       "label": "frontal",
       "activation": 0.46,
-      "novelty": 0.6134969325153374,
+      "novelty": 0.5970149253731344,
       "conflict": 0,
-      "score": 0.7448441717791412
+      "score": 0.7403940298507463
     }
   ],
   "skills": {
@@ -122,8 +122,8 @@
       "successes": 1601
     },
     "evolve": {
-      "attempts": 94,
-      "successes": 54
+      "attempts": 95,
+      "successes": 55
     },
     "experiment": {
       "attempts": 592,
