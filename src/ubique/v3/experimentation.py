@@ -36,7 +36,14 @@ def run_local_experiment(spec: dict, ctx: dict) -> dict:
                "limitations": "Memory retrieval and textual overlap are not proof.",
                "alternative": "The apparent connection may be verbal rather than causal."}
 
-    if kind in {"source_disagreement", "compare_sources", "counterexample", "contrast"}:
+    if kind=="review_claim" and spec.get("claim_id") in ctx["world"].claims:
+        claim=ctx["world"].claims[spec["claim_id"]]
+        ranked=_source_matches(episodes,claim["statement"])
+        review=ctx["world"].review(spec["claim_id"],ranked[:8],generation=generation)
+        outcome.update({"status":review["status"],"review":review,
+                        "evidence_ids":list(dict.fromkeys(review["supporting"]+review["opposing"])),
+                        "next_question":"Which independent observation could resolve this claim?"})
+    elif kind in {"source_disagreement", "compare_sources", "counterexample", "contrast"}:
         for a in ranked[:24]:
             for b in ranked[:48]:
                 if a.get("source") == b.get("source"):
@@ -74,6 +81,11 @@ def run_local_experiment(spec: dict, ctx: dict) -> dict:
             "next_question": "What observation could disconfirm the proposed link?",
             "interpretation": "Retrieved memories are leads, not proof of a hypothesis.",
         })
+    outcome["informative"] = bool(outcome["evidence_ids"]) and (
+        outcome["status"] in {"observed_associations","textual_support","possible_conflict"}
+        or (outcome["status"]=="observed_comparison" and
+            any(a.get("verdict") in {"plausible","directly_supported","contested"}
+                for a in outcome.get("assessments",[]))))
     ctx["hippocampus"].journal.append("experiment_observation", outcome,
                                        generation=generation)
     return outcome

@@ -6,6 +6,8 @@ or inverted claims, but do not certify truth. Disagreements stay unresolved.
 from __future__ import annotations
 
 import re
+from urllib.parse import urlsplit
+import hashlib
 from dataclasses import dataclass, asdict
 from .hippocampus import terms
 
@@ -43,6 +45,16 @@ class EvidenceAssessment:
     def as_dict(self):
         return asdict(self)
 
+def source_family(episode: dict) -> str:
+    """Group sources conservatively; different URLs do not prove independence."""
+    author=str((episode.get("payload") or {}).get("author") or "").casefold().strip()
+    if author:
+        return "author:"+author
+    source=str(episode.get("source") or "")
+    if source.startswith(("http://","https://")):
+        return "web:"+(urlsplit(source).hostname or "").removeprefix("www.")
+    return source or "unknown"
+
 def assess(statement: str, cited_episodes: list[dict]) -> EvidenceAssessment:
     quoted = [e for e in cited_episodes if e.get("epistemic_status") in SOURCE_STATUSES
               and str(e.get("text","")).strip()]
@@ -56,6 +68,7 @@ def assess(statement: str, cited_episodes: list[dict]) -> EvidenceAssessment:
     common = 0
     contradictions = 0
     independent = set()
+    fingerprints = set()
     for episode in quoted:
         passage = str(episode.get("text",""))[:4000]
         passage_tokens = informative_tokens(passage)
@@ -69,7 +82,10 @@ def assess(statement: str, cited_episodes: list[dict]) -> EvidenceAssessment:
         coverage = hits/max(1,len(claim))
         best = max(best,coverage)
         common = max(common,hits)
-        independent.add(str(episode.get("source") or episode.get("id")))
+        fingerprint=hashlib.sha256(" ".join(passage.casefold().split()).encode()).hexdigest()
+        if coverage >= .45 and hits >= 2 and fingerprint not in fingerprints:
+            independent.add(source_family(episode))
+            fingerprints.add(fingerprint)
         assertion_neg = bool(set(re.findall(r"\b[\w]+\b",statement.casefold())) & DENIALS)
         local_neg = bool(set(re.findall(r"\b[\w]+\b",closest.casefold())) & DENIALS)
         if local_hits >= 3 and (local_hits/max(1,len(claim))) >= .65 and assertion_neg != local_neg:

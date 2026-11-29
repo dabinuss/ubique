@@ -28,17 +28,63 @@ class WorldModel:
         if not text.strip():raise ValueError("Empty claim")
         cid="claim:"+key(text)
         former=self.claims.get(cid,{})
-        sources=list(dict.fromkeys(list(former.get("source_refs",[]))+list(source_refs)))
+        source_refs=list(source_refs)
+        counter_refs=list(counter_refs)
+        old_sources=list(former.get("source_refs",[]))
+        old_counters=list(former.get("counter_refs",[]))
+        new_sources=set(source_refs)-set(old_sources)
+        new_counters=set(counter_refs)-set(old_counters)
+        sources=list(dict.fromkeys(old_sources+source_refs))
+        counters=list(dict.fromkeys(old_counters+counter_refs))
+        # Repetition is not evidence. Retain unresolved counter-evidence.
+        if former and not new_sources and not new_counters:
+            status=former["status"]
+        elif former.get("status") in {"DISPUTED","REJECTED"} and status not in {"DISPUTED","REJECTED"}:
+            status=former["status"]
         out={"id":cid,"statement":text[:2800],"status":status,
-             "source_refs":sources[:32],"counter_refs":list(counter_refs)[:32],
+             "source_refs":sources[-32:],"counter_refs":counters[-32:],
              "confidence":min(.98,max(.01,float(confidence))),
              "revisions":int(former.get("revisions",0))+1}
         # Absence of independent evidence must not promote an hypothesis.
-        if former and not set(source_refs)-set(former.get("source_refs",[])):
+        if former and not new_sources and not new_counters:
             out["confidence"]=former.get("confidence",out["confidence"])
+        elif former and new_counters:
+            out["confidence"]=min(out["confidence"],former.get("confidence",out["confidence"]))
         self.journal.append("claim",out,generation=generation)
         self.claims[cid]=out
         return out
+
+    def review(self, identifier: str, episodes: list[dict], *, generation=None):
+        """Revisit a claim using real passages; lexical checks are not proof."""
+        from .evidence import assess
+        former=self.claims[identifier]
+        statement=former["statement"]
+        supporting=[]
+        opposing=[]
+        assessments=[]
+        for ep in episodes:
+            eid=ep.get("id")
+            if not eid:
+                continue
+            assessment=assess(statement,[ep])
+            assessments.append({"id":eid,**assessment.as_dict()})
+            if assessment.verdict=="contested":
+                opposing.append(eid)
+            elif assessment.verdict=="directly_supported":
+                supporting.append(eid)
+        outcome={"claim_id":identifier,"supporting":supporting,"opposing":opposing,
+                 "assessments":assessments,"status":"inconclusive"}
+        if opposing:
+            self.claim(statement,status="DISPUTED",source_refs=supporting,
+                       counter_refs=opposing,confidence=min(.25,former["confidence"]),
+                       generation=generation)
+            outcome["status"]="possible_conflict"
+        elif supporting:
+            self.claim(statement,status=former["status"],source_refs=supporting,
+                       confidence=former["confidence"],generation=generation)
+            outcome["status"]="textual_support"
+        self.journal.append("claim_review",outcome,generation=generation)
+        return outcome
 
     def prediction(self,statement:str,*,expected:str,context:str="",generation=None):
         id_="prediction:"+key(statement+expected)

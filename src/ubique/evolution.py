@@ -238,6 +238,10 @@ def _tests_pass() -> tuple[bool, str]:
     commands = [
         ["python", "-m", "compileall", "-q", "src"],
         ["python", "-c", "from ubique.v3.runtime import UbiqueV3"],
+        # Only this executable learning contract is a hard gate; broader
+        # cognitive assertions remain advisory.
+        ["python", "-m", "pytest", "-q",
+         "tests/test_v3_cognitive_relevance.py::test_semantic_observation_returns_cleanly_and_updates_term_cache"],
     ]
     output: list[str] = []
     for cmd in commands:

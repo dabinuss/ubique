@@ -238,6 +238,17 @@ class UbiqueV3:
                  "hypothesis":pending.get("question",focus),
                  "source_ids":pending.get("source_ids",[])},
                 .77, source="curiosity"))
+        if generation % 17 == 0 or "experiment" not in self.history[-40:]:
+            reviewed={e.get("data",{}).get("claim_id") for e in
+                      self.journal.recent("claim_review",limit=100)}
+            pending_claim=next((c for c in reversed(list(self.world.claims.values()))
+                if c.get("status") in {"HYPOTHESIS","INFERRED","DISPUTED"}
+                and c["id"] not in reviewed
+                and not c["statement"].startswith(("Open question:","Two passages share"))),None)
+            if pending_claim:
+                candidates.append(Candidate("experiment","Revisit an existing claim",
+                    {"experiment_type":"review_claim","claim_id":pending_claim["id"],
+                     "hypothesis":pending_claim["statement"]},.82,source="epistemic_curiosity"))
         if generation % 13 == 0 or "question" not in self.history[-40:]:
             candidates.append(Candidate("question",
                 "Compare distinct books and leave an open question",
@@ -296,9 +307,11 @@ class UbiqueV3:
         from .research import discover
         if not topic:return Result("search",False,"No topic available")
         previous=read_json("v3.json",{})
-        last=int(previous.get("last_search_generation",-100) or -100)
+        recent=self.journal.recent("research_attempt",limit=1)
+        last=int(recent[-1].get("generation") or -100) if recent else int(previous.get("last_search_generation",-100) or -100)
         if generation-last<20:
-            return Result("search",True,"Waiting before next external source request")
+            return Result("search",False,"External research cooldown")
+        self.journal.append("research_attempt",{"topic":topic},generation=generation)
         try:
             results=discover(topic)
         except Exception as exc:
@@ -317,6 +330,8 @@ class UbiqueV3:
             self.curiosity.notice(item["title"],novelty=.7,progress=.5,
                                   source=ep["id"],generation=generation)
             seen.append(ep["id"])
+        if seen:
+            self.journal.append("research_success",{"topic":topic,"evidence_ids":seen},generation=generation)
         return Result("search",bool(seen),"Acquired "+str(len(seen))+
                       " attributable external articles",seen)
 
@@ -402,6 +417,9 @@ class UbiqueV3:
         self.cortex.changes.clear()
         if self.journal.manifest["events"]-self.journal.manifest["snapshot_events"]>=160:
             self.journal.snapshot(self.cortex.as_dict())
+        previous=read_json("v3.json",{})
+        research_attempt=self.journal.recent("research_attempt",limit=1)
+        research_success=self.journal.recent("research_success",limit=1)
         status={"version":3,"architecture":"neurocognitive-v3",
                 "timestamp":utc_now(),"generation":generation,"focus":focus,
                 "last_action":chosen.kind,"last_action_success":result.success,
@@ -409,8 +427,13 @@ class UbiqueV3:
                 "last_provider":packet.get("provider"),
                 "last_provider_generation":generation if packet.get("provider")
                      else read_json("v3.json",{}).get("last_provider_generation",-100),
-                "last_search_generation":generation if chosen.kind=="search"
-                     else read_json("v3.json",{}).get("last_search_generation",-100),
+                "last_search_generation":research_attempt[-1]["generation"] if research_attempt
+                     else previous.get("last_search_generation",-100),
+                "last_successful_search_generation":research_success[-1]["generation"] if research_success
+                     else previous.get("last_successful_search_generation"),
+                "claim_reviews":sum(1 for e in self.journal.events() if e["kind"]=="claim_review"),
+                "informative_experiments":sum(1 for e in self.journal.events()
+                    if e["kind"]=="experiment_observation" and e["data"].get("informative")),
                 "cortex":{"nodes":len(self.cortex.nodes),
                           "synapses":len(self.cortex.edges),
                           "active":sum(n.activation>.05 for n in self.cortex.nodes.values()),
@@ -471,12 +494,12 @@ class UbiqueV3:
             self.cortex.step()
             candidates=self._candidates(generation,focus,recall,model)
             # Exploration can broaden knowledge, not repeat identical wishes.
-            if focus and (generation%23==0 or not reading_candidates(self.curiosity)):
-                # Periodically seek knowledge beyond the initial book collection.
-                last_search=int(read_json("v3.json",{}).get("last_search_generation",-100) or -100)
-                if generation-last_search>=20:
-                    candidates.append(Candidate("search","Acquire new general knowledge about "+focus,
-                              {"topic":focus},.83+min(.55,max(0,generation-last_search-20)*.008)))
+            last_search=int(read_json("v3.json",{}).get("last_search_generation",-100) or -100)
+            overdue=generation-last_search
+            if focus and overdue>=20 and (overdue>=60 or generation%23==0
+                                           or not reading_candidates(self.curiosity)):
+                candidates.append(Candidate("search","Acquire new general knowledge about "+focus,
+                              {"topic":focus},.83+min(1.1,max(0,overdue-20)*.008)))
             discovery=self._discovery_candidate(generation,focus,candidates)
             if discovery is not None:
                 candidates.append(discovery)
@@ -522,12 +545,15 @@ class UbiqueV3:
                 "kind":chosen.kind,"success":result.success,
                 "provider":result.provider,"reason":chosen.reason,
                 "effect":result.effect,"evidence_ids":result.evidence_ids,
-                "payload":result.payload},generation=generation)
+                "payload":result.payload,
+                "informative":result.payload.get("informative")},generation=generation)
             if chosen.kind not in {"rest","consolidate"}:
                 self.cortex.feedback([n.id for n in
                     sorted(self.cortex.nodes.values(),
                            key=lambda n:n.activation,reverse=True)[:6]],
-                    1 if result.success else -0.5)
+                    (0.1 if chosen.kind=="experiment" and result.success
+                     and not result.payload.get("informative",False)
+                     else 1 if result.success else -0.5))
             self.cortex.homeostasis()
             self._persist(generation,result,chosen,packet,focus)
             finish_cycle(state,"v3:action="+chosen.kind+
