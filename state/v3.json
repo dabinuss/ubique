@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-11-29T13:05:59.576075+00:00",
-  "generation": 10458,
-  "focus": "Analysis of the Phenomena of the Human Mind",
-  "last_action": "consolidate",
+  "timestamp": "2026-11-29T13:21:31.176539+00:00",
+  "generation": 10459,
+  "focus": "The Principles of Psychology, Volume 2 (of 2)",
+  "last_action": "explore",
   "last_action_success": true,
-  "last_action_detail": "nrem consolidation",
+  "last_action_detail": "Recombined existing memories",
   "last_provider": null,
   "last_provider_generation": 10455,
   "last_search_generation": 8901,
@@ -35,7 +35,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 67340,
+    "events": 67344,
     "segments": 2336,
     "compressed_snapshot": true,
     "snapshot_events": 67340
@@ -43,6 +43,22 @@
   "migration": "v3_snapshot_and_deltas",
   "evidence_reviews": 2845,
   "workspace": [
+    {
+      "node_id": "concept:ae835b22fe866b40",
+      "label": "circumstances",
+      "activation": 1.0,
+      "novelty": 0.04487323311644604,
+      "conflict": 0,
+      "score": 0.8721157729414404
+    },
+    {
+      "node_id": "concept:e0f895872d65b2528fee",
+      "label": "knowledge",
+      "activation": 1.0,
+      "novelty": 0.04113533525298231,
+      "conflict": 0,
+      "score": 0.8711065405183052
+    },
     {
       "node_id": "concept:3f8b4464a99de3dc8c5c",
       "label": "religious",
@@ -60,14 +76,6 @@
       "score": 0.8632926829268293
     },
     {
-      "node_id": "concept:8b16ced79976e6a1",
-      "label": "action",
-      "activation": 1.0,
-      "novelty": 0.012155099064057373,
-      "conflict": 0,
-      "score": 0.8632818767472956
-    },
-    {
       "node_id": "concept:1c48f6310f1c849b4ac3",
       "label": "mind",
       "activation": 1.0,
@@ -76,28 +84,20 @@
       "score": 0.8618071079579681
     },
     {
-      "node_id": "concept:7959141b651674e737d9",
-      "label": "paralleled",
+      "node_id": "concept:1e5fac867454a4fec29b",
+      "label": "connections",
       "activation": 0.46,
-      "novelty": 0.6688963210702341,
+      "novelty": 0.7874015748031495,
       "conflict": 0,
-      "score": 0.7598020066889632
+      "score": 0.7917984251968504
     },
     {
-      "node_id": "concept:9c0796e11275d2bb06c6",
-      "label": "fallacious",
+      "node_id": "concept:e3456bc1f4d270f4a979",
+      "label": "lead",
       "activation": 0.46,
-      "novelty": 0.6688963210702341,
+      "novelty": 0.6493506493506493,
       "conflict": 0,
-      "score": 0.7598020066889632
-    },
-    {
-      "node_id": "concept:92e9d3ed8fb9bf719368",
-      "label": "enlargement",
-      "activation": 0.46,
-      "novelty": 0.6309148264984227,
-      "conflict": 0,
-      "score": 0.7495470031545741
+      "score": 0.7545246753246754
     }
   ],
   "skills": {
@@ -110,8 +110,8 @@
       "successes": 1798
     },
     "explore": {
-      "attempts": 1460,
-      "successes": 1442
+      "attempts": 1461,
+      "successes": 1443
     },
     "consolidate": {
       "attempts": 2176,
