@@ -1,47 +1,50 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-11-29T13:25:49.073750+00:00",
-  "generation": 10460,
+  "timestamp": "2026-11-29T17:45:21.097534+00:00",
+  "generation": 10461,
   "focus": "Human Nature and Conduct",
-  "last_action": "consolidate",
+  "last_action": "search",
   "last_action_success": true,
-  "last_action_detail": "nrem consolidation",
-  "last_provider": null,
-  "last_provider_generation": 10455,
-  "last_search_generation": 8901,
+  "last_action_detail": "Acquired 3 attributable external articles",
+  "last_provider": "gemini",
+  "last_provider_generation": 10461,
+  "last_search_generation": 10461,
+  "last_successful_search_generation": 10461,
+  "claim_reviews": 0,
+  "informative_experiments": 0,
   "cortex": {
     "nodes": 16439,
-    "synapses": 135598,
+    "synapses": 135699,
     "active": 120,
-    "archived_synapses": 62948
+    "archived_synapses": 62927
   },
   "memory": {
-    "episodes": 6966,
-    "claims": 9216,
+    "episodes": 6971,
+    "claims": 9220,
     "stances": 51,
-    "interests": 151,
-    "associative_comparisons": 5731,
+    "interests": 153,
+    "associative_comparisons": 5737,
     "screened_interpretations": 68,
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9216,
-    "with_evidence_refs": 8006,
+    "total": 9220,
+    "with_evidence_refs": 8010,
     "without_evidence_refs": 1210,
-    "source_claims": 1999,
-    "hypotheses": 7086,
+    "source_claims": 2000,
+    "hypotheses": 7089,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 67351,
+    "events": 67382,
     "segments": 2337,
     "compressed_snapshot": true,
     "snapshot_events": 67340
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2845,
+  "evidence_reviews": 2846,
   "workspace": [
     {
       "node_id": "concept:ae835b22fe866b40",
@@ -71,39 +74,39 @@
       "node_id": "concept:8974969f9f1dd713",
       "label": "without",
       "activation": 1.0,
-      "novelty": 0.012195121951219513,
+      "novelty": 0.012181751735899622,
       "conflict": 0,
-      "score": 0.8632926829268293
+      "score": 0.8632890729686928
     },
     {
       "node_id": "concept:1c48f6310f1c849b4ac3",
       "label": "mind",
       "activation": 1.0,
-      "novelty": 0.0066929924369185465,
+      "novelty": 0.006690977217222576,
       "conflict": 0,
-      "score": 0.8618071079579681
+      "score": 0.8618065638486501
     },
     {
       "node_id": "concept:1e5fac867454a4fec29b",
       "label": "connections",
       "activation": 0.46,
-      "novelty": 0.7604562737642586,
+      "novelty": 0.7352941176470589,
       "conflict": 0,
-      "score": 0.78452319391635
+      "score": 0.777729411764706
     },
     {
       "node_id": "concept:e3456bc1f4d270f4a979",
       "label": "lead",
       "activation": 0.46,
-      "novelty": 0.6309148264984227,
+      "novelty": 0.6134969325153374,
       "conflict": 0,
-      "score": 0.7495470031545741
+      "score": 0.7448441717791412
     }
   ],
   "skills": {
     "search": {
-      "attempts": 281,
-      "successes": 280
+      "attempts": 282,
+      "successes": 281
     },
     "read": {
       "attempts": 1803,
