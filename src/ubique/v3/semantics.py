@@ -4,6 +4,7 @@ import random
 from .hippocampus import terms
 from .text_quality import clean_source, concept_terms, meaningful_sentences
 from .world_model import key
+from .evidence import source_family
 
 GENERIC_TERMS = {
     "about", "after", "again", "against", "also", "another", "because",
@@ -101,7 +102,7 @@ class SemanticLearner:
 
     def observe(self, episode: dict, *, generation=None) -> list[dict]:
         status = episode.get("epistemic_status")
-        if status not in {"source_passage", "exploratory_question", "association_hypothesis", "insight"}:
+        if status != "source_passage":
             return []
         eid = episode.get("id")
         if not eid or not self.family(episode):
@@ -139,11 +140,12 @@ class SemanticLearner:
         choices = []
         for other in reversed(earlier):
             if (other.get("id") == eid or
-                    other.get("epistemic_status") not in {"source_passage", "exploratory_question", "association_hypothesis", "insight"}):
+                    other.get("epistemic_status") != "source_passage" or
+                    not self.family(other)):
                 continue
             # Relax strict family restriction if options are extremely scarce,
             # but allow same-family comparisons when curiosity is high or the dataset is modest.
-            if (self.family(other) and self.family(other) == self.family(episode) and
+            if (source_family(other) == source_family(episode) and
                 len(earlier) > 10 and self.exploration_factor < 0.2):
                 continue
             shared = current & self._concepts(other)
@@ -169,7 +171,7 @@ class SemanticLearner:
         if not choices and len(current) >= 2:
             for other in reversed(earlier):
                 if (other.get("id") == eid or
-                        other.get("epistemic_status") not in {"source_passage", "exploratory_question", "association_hypothesis", "insight"} or
+                        other.get("epistemic_status") != "source_passage" or
                         not self.family(other)):
                     continue
                 other_concepts = self._concepts(other)
@@ -191,10 +193,13 @@ class SemanticLearner:
             if identifier in self.comparisons or not shared:
                 continue
             words = sorted(shared)[:5]
-            question = ("Where do these authors agree or differ regarding " +
+            independent=source_family(episode)!=source_family(other)
+            question = (("Where do these authors agree or differ regarding " if independent
+                         else "How do these passages develop the topic of ") +
                         ", ".join(words[:3]) + "? What further evidence could test this?")
             comparison = {
-                "id": identifier, "kind": "cross_source_comparison",
+                "id": identifier, "kind": "cross_source_comparison" if independent else "within_source_comparison",
+                "distinct_source_groups": independent,
                 "topic": ", ".join(words), "source_families": [
                     self.family(episode), self.family(other)],
                 "evidence_ids": pair,
@@ -217,7 +222,7 @@ class SemanticLearner:
             result.append(comparison)
             produced += 1
             a, b = self.cortex.ensure(words[0]), self.cortex.ensure(words[-1])
-            self.cortex.connect(a.id, b.id, relation="compared_in_sources",
+            self.cortex.connect(a.id, b.id, relation="compared_in_sources" if independent else "within_source_association",
                                 weight=.18, event_id=identifier)
         # An extracted quotation by itself is not a successful comparison.
         self._adjust_exploration_factor(produced_comparisons=produced > 0)

@@ -41,3 +41,15 @@ def test_review_keeps_textual_support_tentative(tmp_path):
     assert result["status"]=="textual_support"
     assert world.claims[claim["id"]]["status"]=="HYPOTHESIS"
     assert world.claims[claim["id"]]["source_refs"]==["source:a"]
+
+
+def test_model_generated_text_is_not_reclassified_as_source(tmp_path):
+    from ubique.v3.semantics import SemanticLearner
+    journal=Journal(tmp_path/"v3")
+    hip=Hippocampus(journal,legacy_path=tmp_path/"none")
+    world=WorldModel(journal)
+    learner=SemanticLearner(journal,hip,world,Cortex())
+    imagined=hip.encode("Memory and attention contribute to learning in cognitive experiments.",
+                       source="library:example",epistemic_status="association_hypothesis")
+    assert learner.observe(imagined,generation=1)==[]
+    assert not world.claims

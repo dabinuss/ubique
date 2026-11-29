@@ -230,7 +230,7 @@ def _benchmark_optional(*, candidate_isolation: bool = False) -> int | None:
 
 
 def _tests_pass() -> tuple[bool, str]:
-    """Only broken source/imports block a reversible autonomous code proposal.
+    """Broken source/imports or the semantic runtime smoke test block publication.
 
     The comprehensive suite remains visible and useful, but its unrelated
     historical assertions must not govern Ubique's future cognitive choices.
