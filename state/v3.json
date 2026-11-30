@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-11-30T04:38:34.160711+00:00",
-  "generation": 10486,
+  "timestamp": "2026-11-30T04:42:55.708336+00:00",
+  "generation": 10487,
   "focus": "Mental Evolution in Man: Origin of Human Faculty",
-  "last_action": "read",
+  "last_action": "explore",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
+  "last_action_detail": "Recombined existing memories",
   "last_provider": null,
   "last_provider_generation": 10484,
   "last_search_generation": 10461,
@@ -14,10 +14,10 @@
   "claim_reviews": 1,
   "informative_experiments": 0,
   "cortex": {
-    "nodes": 16462,
+    "nodes": 16463,
     "synapses": 135992,
     "active": 120,
-    "archived_synapses": 63016
+    "archived_synapses": 63094
   },
   "memory": {
     "episodes": 6980,
@@ -38,46 +38,14 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 67543,
-    "segments": 2343,
+    "events": 67547,
+    "segments": 2344,
     "compressed_snapshot": true,
     "snapshot_events": 67501
   },
   "migration": "v3_snapshot_and_deltas",
   "evidence_reviews": 2851,
   "workspace": [
-    {
-      "node_id": "concept:dfd34a31322c29f8",
-      "label": "concepts",
-      "activation": 1.0,
-      "novelty": 0.15625,
-      "conflict": 0,
-      "score": 0.9021875000000001
-    },
-    {
-      "node_id": "concept:f59729641e18423b",
-      "label": "characteristics",
-      "activation": 1.0,
-      "novelty": 0.09250693802035152,
-      "conflict": 0,
-      "score": 0.884976873265495
-    },
-    {
-      "node_id": "concept:411f62e7fd037280",
-      "label": "actually",
-      "activation": 1.0,
-      "novelty": 0.042471862391165856,
-      "conflict": 0,
-      "score": 0.8714674028456149
-    },
-    {
-      "node_id": "concept:2331eb33ce2c3766148e",
-      "label": "philosophy",
-      "activation": 1.0,
-      "novelty": 0.03647638154295094,
-      "conflict": 0,
-      "score": 0.8698486230165967
-    },
     {
       "node_id": "concept:3f8b4464a99de3dc8c5c",
       "label": "religious",
@@ -87,12 +55,20 @@
       "score": 0.8691016349233103
     },
     {
-      "node_id": "concept:31e73ca869764686",
-      "label": "nature",
+      "node_id": "concept:8974969f9f1dd713",
+      "label": "without",
       "activation": 1.0,
-      "novelty": 0.00845522955948254,
+      "novelty": 0.012141816415735794,
       "conflict": 0,
-      "score": 0.8622829119810602
+      "score": 0.8632782904322487
+    },
+    {
+      "node_id": "concept:8b16ced79976e6a1",
+      "label": "action",
+      "activation": 1.0,
+      "novelty": 0.012121946784653616,
+      "conflict": 0,
+      "score": 0.8632729256318565
     },
     {
       "node_id": "concept:1c48f6310f1c849b4ac3",
@@ -101,6 +77,30 @@
       "novelty": 0.006672894701721607,
       "conflict": 0,
       "score": 0.8618016815694649
+    },
+    {
+      "node_id": "concept:81dab76012c8817cb4a0",
+      "label": "plunge",
+      "activation": 0.46,
+      "novelty": 0.9569377990430623,
+      "conflict": 0,
+      "score": 0.837573205741627
+    },
+    {
+      "node_id": "concept:528159b45697166be9a6",
+      "label": "shower",
+      "activation": 0.46,
+      "novelty": 0.9174311926605504,
+      "conflict": 0,
+      "score": 0.8269064220183486
+    },
+    {
+      "node_id": "concept:32e5f6b175903e70b3fc",
+      "label": "frowns",
+      "activation": 0.46,
+      "novelty": 0.9174311926605504,
+      "conflict": 0,
+      "score": 0.8269064220183486
     }
   ],
   "skills": {
@@ -113,8 +113,8 @@
       "successes": 1801
     },
     "explore": {
-      "attempts": 1466,
-      "successes": 1448
+      "attempts": 1467,
+      "successes": 1449
     },
     "consolidate": {
       "attempts": 2184,
