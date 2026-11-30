@@ -143,9 +143,9 @@ class SemanticLearner:
                     other.get("epistemic_status") != "source_passage" or
                     not self.family(other)):
                 continue
-            # Relax strict family restriction if options are extremely scarce,
-            # but allow same-family comparisons when curiosity is high or the dataset is modest.
+            # Allow cross-source comparison between library passages or different source groups.
             if (source_family(other) == source_family(episode) and
+                source_family(episode).startswith("library:") and
                 len(earlier) > 10 and self.exploration_factor < 0.2):
                 continue
             shared = current & self._concepts(other)
