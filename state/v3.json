@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-11-30T23:46:08.996340+00:00",
-  "generation": 10507,
-  "focus": "An Enquiry Concerning Human Understanding",
-  "last_action": "evolve",
+  "timestamp": "2026-11-30T23:51:16.391857+00:00",
+  "generation": 10508,
+  "focus": "John Dewey",
+  "last_action": "explore",
   "last_action_success": true,
-  "last_action_detail": "{\"accepted\": true, \"title\": \"Fix SemanticLearner family matching condition to enable cross-source comparisons\", \"summary\": \"Adjusts the strict source_family filter in SemanticLearner.observe to allow cross-source comparisons when examining multiple library passages, avoiding the false negative trap where library texts were erroneously restricted.\", \"branch\": \"main\", \"pr_url\": null, \"commit_sha\": \"",
+  "last_action_detail": "Recombined existing memories",
   "last_provider": null,
   "last_provider_generation": 10506,
   "last_search_generation": 10488,
@@ -38,7 +38,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 67698,
+    "events": 67702,
     "segments": 2349,
     "compressed_snapshot": true,
     "snapshot_events": 67662
@@ -90,17 +90,17 @@
       "node_id": "concept:0e4206b5def6e2a33fef",
       "label": "abreast",
       "activation": 0.46,
-      "novelty": 0.6896551724137931,
+      "novelty": 0.6688963210702341,
       "conflict": 0,
-      "score": 0.7654068965517242
+      "score": 0.7598020066889632
     },
     {
       "node_id": "concept:f4b0ec7733372a0cb969",
       "label": "midmost",
       "activation": 0.46,
-      "novelty": 0.6896551724137931,
+      "novelty": 0.6688963210702341,
       "conflict": 0,
-      "score": 0.7654068965517242
+      "score": 0.7598020066889632
     }
   ],
   "skills": {
@@ -113,8 +113,8 @@
       "successes": 1802
     },
     "explore": {
-      "attempts": 1470,
-      "successes": 1452
+      "attempts": 1471,
+      "successes": 1453
     },
     "consolidate": {
       "attempts": 2189,
