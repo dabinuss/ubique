@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-01T00:41:11.501346+00:00",
-  "generation": 10514,
-  "focus": "The Nicomachean Ethics of Aristotle",
-  "last_action": "read",
+  "timestamp": "2026-12-01T00:45:31.790695+00:00",
+  "generation": 10515,
+  "focus": "The Principles of Psychology, Volume 1 (of 2)",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
+  "last_action_detail": "nrem consolidation",
   "last_provider": null,
   "last_provider_generation": 10512,
   "last_search_generation": 10511,
@@ -14,10 +14,10 @@
   "claim_reviews": 3,
   "informative_experiments": 0,
   "cortex": {
-    "nodes": 16482,
-    "synapses": 136301,
+    "nodes": 16484,
+    "synapses": 136339,
     "active": 120,
-    "archived_synapses": 63167
+    "archived_synapses": 63135
   },
   "memory": {
     "episodes": 6992,
@@ -38,7 +38,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 67764,
+    "events": 67771,
     "segments": 2351,
     "compressed_snapshot": true,
     "snapshot_events": 67662
@@ -55,12 +55,28 @@
       "score": 0.8725727590221188
     },
     {
+      "node_id": "concept:e0f895872d65b2528fee",
+      "label": "knowledge",
+      "activation": 1.0,
+      "novelty": 0.04098360655737705,
+      "conflict": 0,
+      "score": 0.8710655737704918
+    },
+    {
       "node_id": "concept:2331eb33ce2c3766148e",
       "label": "philosophy",
       "activation": 1.0,
       "novelty": 0.03647638154295094,
       "conflict": 0,
       "score": 0.8698486230165967
+    },
+    {
+      "node_id": "concept:53e5e7c5a884893739c4",
+      "label": "experience",
+      "activation": 1.0,
+      "novelty": 0.03219575016097875,
+      "conflict": 0,
+      "score": 0.8686928525434643
     },
     {
       "node_id": "concept:f2d44b8ac655a7ad",
@@ -82,25 +98,9 @@
       "node_id": "concept:31e73ca869764686",
       "label": "nature",
       "activation": 1.0,
-      "novelty": 0.008429570934839417,
+      "novelty": 0.008423180592991913,
       "conflict": 0,
-      "score": 0.8622759841524066
-    },
-    {
-      "node_id": "concept:beef0ddba1e656eb6bee",
-      "label": "essays",
-      "activation": 0.46,
-      "novelty": 0.6493506493506493,
-      "conflict": 0,
-      "score": 0.7545246753246754
-    },
-    {
-      "node_id": "concept:2b214ddf3326016519af",
-      "label": "revision",
-      "activation": 0.46,
-      "novelty": 0.6493506493506493,
-      "conflict": 0,
-      "score": 0.7545246753246754
+      "score": 0.8622742587601078
     }
   ],
   "skills": {
@@ -117,8 +117,8 @@
       "successes": 1453
     },
     "consolidate": {
-      "attempts": 2191,
-      "successes": 2191
+      "attempts": 2192,
+      "successes": 2192
     },
     "connect": {
       "attempts": 1624,
