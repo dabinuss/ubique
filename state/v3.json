@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-01T07:46:21.684516+00:00",
-  "generation": 10526,
-  "focus": "Psychology: Briefer Course",
-  "last_action": "read",
+  "timestamp": "2026-12-01T07:50:47.751740+00:00",
+  "generation": 10527,
+  "focus": "A Treatise of Human Nature",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
+  "last_action_detail": "observed_comparison",
   "last_provider": null,
   "last_provider_generation": 10523,
   "last_search_generation": 10511,
@@ -14,7 +14,7 @@
   "claim_reviews": 4,
   "informative_experiments": 0,
   "cortex": {
-    "nodes": 16489,
+    "nodes": 16490,
     "synapses": 136418,
     "active": 120,
     "archived_synapses": 63110
@@ -38,7 +38,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 67842,
+    "events": 67847,
     "segments": 2354,
     "compressed_snapshot": true,
     "snapshot_events": 67824
@@ -46,6 +46,22 @@
   "migration": "v3_snapshot_and_deltas",
   "evidence_reviews": 2861,
   "workspace": [
+    {
+      "node_id": "concept:721048dc35951006",
+      "label": "observations",
+      "activation": 1.0,
+      "novelty": 0.1,
+      "conflict": 0,
+      "score": 0.887
+    },
+    {
+      "node_id": "concept:f59729641e18423b",
+      "label": "characteristics",
+      "activation": 1.0,
+      "novelty": 0.09250693802035152,
+      "conflict": 0,
+      "score": 0.884976873265495
+    },
     {
       "node_id": "concept:8153c4e65bb853c8",
       "label": "identity",
@@ -63,12 +79,12 @@
       "score": 0.8708455513155253
     },
     {
-      "node_id": "concept:2331eb33ce2c3766148e",
-      "label": "philosophy",
+      "node_id": "concept:0e0b1daa1aba5ebe",
+      "label": "question",
       "activation": 1.0,
-      "novelty": 0.036416605972323386,
+      "novelty": 0.036120642947444465,
       "conflict": 0,
-      "score": 0.8698324836125273
+      "score": 0.86975257359581
     },
     {
       "node_id": "concept:53e5e7c5a884893739c4",
@@ -85,22 +101,6 @@
       "novelty": 0.024521824423737126,
       "conflict": 0,
       "score": 0.866620892594409
-    },
-    {
-      "node_id": "concept:6907de2e8144a57274c7",
-      "label": "treatise",
-      "activation": 1.0,
-      "novelty": 0.023940627244433806,
-      "conflict": 0,
-      "score": 0.8664639693559972
-    },
-    {
-      "node_id": "concept:31e73ca869764686",
-      "label": "nature",
-      "activation": 1.0,
-      "novelty": 0.008378718056137411,
-      "conflict": 0,
-      "score": 0.8622622538751572
     }
   ],
   "skills": {
@@ -129,8 +129,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 602,
-      "successes": 600
+      "attempts": 603,
+      "successes": 601
     },
     "question": {
       "attempts": 454,
