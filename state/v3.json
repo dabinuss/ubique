@@ -1,27 +1,27 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-01T00:16:34.690227+00:00",
-  "generation": 10511,
-  "focus": "A Treatise of Human Nature",
-  "last_action": "search",
+  "timestamp": "2026-12-01T00:20:56.449455+00:00",
+  "generation": 10512,
+  "focus": "A Treatise of Human Nature (Abstract)",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
-  "last_provider": null,
-  "last_provider_generation": 10506,
+  "last_action_detail": "nrem consolidation",
+  "last_provider": "gemini",
+  "last_provider_generation": 10512,
   "last_search_generation": 10511,
   "last_successful_search_generation": 10511,
   "claim_reviews": 3,
   "informative_experiments": 0,
   "cortex": {
     "nodes": 16480,
-    "synapses": 136249,
+    "synapses": 136281,
     "active": 120,
-    "archived_synapses": 63197
+    "archived_synapses": 63169
   },
   "memory": {
-    "episodes": 6989,
-    "claims": 9258,
+    "episodes": 6991,
+    "claims": 9259,
     "stances": 51,
     "interests": 155,
     "associative_comparisons": 5757,
@@ -29,22 +29,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9258,
-    "with_evidence_refs": 8043,
+    "total": 9259,
+    "with_evidence_refs": 8044,
     "without_evidence_refs": 1215,
     "source_claims": 2005,
-    "hypotheses": 7122,
+    "hypotheses": 7123,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 67740,
+    "events": 67749,
     "segments": 2350,
     "compressed_snapshot": true,
     "snapshot_events": 67662
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2858,
+  "evidence_reviews": 2859,
   "workspace": [
     {
       "node_id": "concept:8153c4e65bb853c8",
@@ -74,33 +74,33 @@
       "node_id": "concept:6907de2e8144a57274c7",
       "label": "treatise",
       "activation": 1.0,
-      "novelty": 0.02401825387294344,
+      "novelty": 0.02396644697423607,
       "conflict": 0,
-      "score": 0.8664849285456948
+      "score": 0.8664709406830438
     },
     {
       "node_id": "concept:31e73ca869764686",
       "label": "nature",
       "activation": 1.0,
-      "novelty": 0.008439174648719357,
+      "novelty": 0.008432769743222162,
       "conflict": 0,
-      "score": 0.8622785771551542
+      "score": 0.8622768478306699
     },
     {
-      "node_id": "concept:0e4206b5def6e2a33fef",
-      "label": "abreast",
+      "node_id": "concept:beef0ddba1e656eb6bee",
+      "label": "essays",
       "activation": 0.46,
-      "novelty": 0.6134969325153374,
+      "novelty": 0.6896551724137931,
       "conflict": 0,
-      "score": 0.7448441717791412
+      "score": 0.7654068965517242
     },
     {
-      "node_id": "concept:f4b0ec7733372a0cb969",
-      "label": "midmost",
+      "node_id": "concept:2b214ddf3326016519af",
+      "label": "revision",
       "activation": 0.46,
-      "novelty": 0.6134969325153374,
+      "novelty": 0.6896551724137931,
       "conflict": 0,
-      "score": 0.7448441717791412
+      "score": 0.7654068965517242
     }
   ],
   "skills": {
@@ -117,8 +117,8 @@
       "successes": 1453
     },
     "consolidate": {
-      "attempts": 2190,
-      "successes": 2190
+      "attempts": 2191,
+      "successes": 2191
     },
     "connect": {
       "attempts": 1623,
