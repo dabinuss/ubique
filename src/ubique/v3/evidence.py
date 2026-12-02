@@ -100,3 +100,33 @@ def assess(statement: str, cited_episodes: list[dict]) -> EvidenceAssessment:
         verdict = "unrelated"
     return EvidenceAssessment(verdict,round(best,3),common,len(quoted),len(independent),
              contradictions>0,"Lexical screening only; independent truth/entailment not established")
+
+
+def normalized_assertion(text: str) -> tuple[str, ...]:
+    """Preserve order, numbers and negation; ignore punctuation and case."""
+    return tuple(re.findall(r"[^\W_]+", text.casefold(), flags=re.UNICODE))
+
+
+def explicit_support(statement: str, episodes: list[dict]) -> list[dict]:
+    """Explicit textual agreement, never proof of factual truth."""
+    target = normalized_assertion(statement)
+    if len(target) < 5 or len(informative_tokens(statement)) < 3 or "?" in statement:
+        return []
+    families, fingerprints, accepted = set(), set(), []
+    for ep in episodes:
+        if ep.get("epistemic_status") != "source_passage" or not ep.get("id"):
+            continue
+        family = source_family(ep)
+        if family in {"unknown", "web:", ""} or family in families:
+            continue
+        passage = str(ep.get("text", ""))
+        fingerprint = normalized_assertion(passage)
+        if fingerprint in fingerprints:
+            continue
+        if not any(normalized_assertion(s) == target and "?" not in s
+                   for s in re.split(r"(?<=[.!?])\s+|\n+", passage)):
+            continue
+        families.add(family)
+        fingerprints.add(fingerprint)
+        accepted.append(ep)
+    return accepted

@@ -253,7 +253,7 @@ def _tests_pass() -> tuple[bool, str]:
 
 
 def _advisory_tests() -> tuple[bool, str]:
-    """Report full-suite regressions as learning evidence, not a veto."""
+    """Run full regression suite; source candidates must pass before publishing."""
     proc = _run(["python", "-m", "pytest", "-q"], timeout=180,
                 check=False, env=_candidate_env())
     return proc.returncode == 0, (proc.stdout + proc.stderr)[-4000:]
@@ -300,6 +300,12 @@ def run_evolution(
 
         advisory_ok, advisory_details = _advisory_tests()
         if not advisory_ok:
+            if any(path.startswith("src/") and path.endswith(".py") for path in changed_paths):
+                return EvolutionOutcome(
+                    False, proposal["title"], proposal["summary"],
+                    reason="candidate tests failed: full regression suite:\n" + advisory_details[-2500:],
+                    baseline_score=baseline_score,
+                )
             log.warning("Autonomous candidate has advisory test failures: %s",
                         advisory_details[-1800:])
         candidate_score = _benchmark_optional(candidate_isolation=True)

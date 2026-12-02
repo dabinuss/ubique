@@ -45,6 +45,8 @@ class WorldModel:
              "source_refs":sources[-32:],"counter_refs":counters[-32:],
              "confidence":min(.98,max(.01,float(confidence))),
              "revisions":int(former.get("revisions",0))+1}
+        if status=="CORROBORATED" and former.get("corroboration_scope"):
+            out["corroboration_scope"]=former["corroboration_scope"]
         # Absence of independent evidence must not promote an hypothesis.
         if former and not new_sources and not new_counters:
             out["confidence"]=former.get("confidence",out["confidence"])
@@ -56,7 +58,7 @@ class WorldModel:
 
     def review(self, identifier: str, episodes: list[dict], *, generation=None):
         """Revisit a claim using real passages; lexical checks are not proof."""
-        from .evidence import assess
+        from .evidence import assess, explicit_support
         former=self.claims[identifier]
         statement=former["statement"]
         supporting=[]
@@ -72,6 +74,7 @@ class WorldModel:
                 opposing.append(eid)
             elif assessment.verdict=="directly_supported":
                 supporting.append(eid)
+        explicit=explicit_support(statement,episodes)
         outcome={"claim_id":identifier,"supporting":supporting,"opposing":opposing,
                  "assessments":assessments,"status":"inconclusive"}
         if opposing:
@@ -79,10 +82,26 @@ class WorldModel:
                        counter_refs=opposing,confidence=min(.25,former["confidence"]),
                        generation=generation)
             outcome["status"]="possible_conflict"
+        elif (len(explicit)>=2 and not former.get("counter_refs")
+              and former["status"] in {"HYPOTHESIS","INFERRED","SOURCE_CLAIM","CORROBORATED"}):
+            sources=list(dict.fromkeys(former.get("source_refs",[])+[e["id"] for e in explicit]))
+            updated={**former,"status":"CORROBORATED","source_refs":sources[-32:],
+                     "corroboration_scope":"explicit_textual_agreement",
+                     "revisions":int(former.get("revisions",0))+1}
+            if former["status"]!="CORROBORATED" or sources[-32:]!=former.get("source_refs"):
+                self.journal.append("claim",updated,generation=generation)
+                self.claims[identifier]=updated
+            outcome["supporting"]=list(dict.fromkeys(supporting+[e["id"] for e in explicit]))
+            outcome["status"]="textual_corroboration"
         elif supporting:
             self.claim(statement,status=former["status"],source_refs=supporting,
                        confidence=former["confidence"],generation=generation)
             outcome["status"]="textual_support"
+        current=self.claims[identifier]
+        outcome["new_evidence_ids"]=sorted(
+            (set(current.get("source_refs",[]))-set(former.get("source_refs",[]))) |
+            (set(current.get("counter_refs",[]))-set(former.get("counter_refs",[]))))
+        outcome["revised"]=current["status"]!=former["status"]
         self.journal.append("claim_review",outcome,generation=generation)
         return outcome
 
