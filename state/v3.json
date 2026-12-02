@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-02T13:01:58.998223+00:00",
-  "generation": 10580,
-  "focus": "The Riddle of the Universe",
-  "last_action": "search",
+  "timestamp": "2026-12-02T13:06:29.498881+00:00",
+  "generation": 10581,
+  "focus": "Christopher Cherniak",
+  "last_action": "read",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
-  "last_provider": "gemini",
+  "last_action_detail": "Read 8000 source characters",
+  "last_provider": null,
   "last_provider_generation": 10580,
   "last_search_generation": 10580,
   "last_successful_search_generation": 10580,
@@ -17,32 +17,32 @@
   "performed_local_experiments": 608,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16539,
-    "synapses": 136972,
+    "nodes": 16540,
+    "synapses": 136996,
     "active": 120,
-    "archived_synapses": 63058
+    "archived_synapses": 63052
   },
   "memory": {
-    "episodes": 7027,
-    "claims": 9309,
+    "episodes": 7028,
+    "claims": 9312,
     "stances": 54,
     "interests": 161,
-    "associative_comparisons": 5787,
+    "associative_comparisons": 5789,
     "screened_interpretations": 71,
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9309,
-    "with_evidence_refs": 8088,
+    "total": 9312,
+    "with_evidence_refs": 8091,
     "without_evidence_refs": 1221,
-    "source_claims": 2015,
-    "hypotheses": 7163,
+    "source_claims": 2016,
+    "hypotheses": 7165,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 68256,
-    "segments": 2368,
+    "events": 68267,
+    "segments": 2369,
     "compressed_snapshot": true,
     "snapshot_events": 68147
   },
@@ -66,12 +66,20 @@
       "score": 0.8705406988092914
     },
     {
+      "node_id": "concept:2331eb33ce2c3766148e",
+      "label": "philosophy",
+      "activation": 1.0,
+      "novelty": 0.0361794500723589,
+      "conflict": 0,
+      "score": 0.869768451519537
+    },
+    {
       "node_id": "concept:31e73ca869764686",
       "label": "nature",
       "activation": 1.0,
-      "novelty": 0.008347245409015025,
+      "novelty": 0.008340979230961715,
       "conflict": 0,
-      "score": 0.862253756260434
+      "score": 0.8622520643923597
     },
     {
       "node_id": "concept:1c48f6310f1c849b4ac3",
@@ -82,28 +90,20 @@
       "score": 0.8617952127659574
     },
     {
-      "node_id": "concept:15d0a26f0766fd7e01cb",
-      "label": "coexisting",
+      "node_id": "concept:b359740f5759d2b39030",
+      "label": "prominence",
       "activation": 0.46,
-      "novelty": 0.6493506493506493,
+      "novelty": 0.8810572687224669,
       "conflict": 0,
-      "score": 0.7545246753246754
+      "score": 0.8170854625550661
     },
     {
-      "node_id": "concept:3642e0f284a496dcd24a",
-      "label": "inextended",
+      "node_id": "concept:5a72f3ca18b8eb49f6c9",
+      "label": "welträtsel",
       "activation": 0.46,
-      "novelty": 0.6493506493506493,
+      "novelty": 0.8163265306122448,
       "conflict": 0,
-      "score": 0.7545246753246754
-    },
-    {
-      "node_id": "concept:8d8752e36fab151d74f7",
-      "label": "mutual",
-      "activation": 0.46,
-      "novelty": 0.5970149253731344,
-      "conflict": 0,
-      "score": 0.7403940298507463
+      "score": 0.7996081632653061
     }
   ],
   "skills": {
@@ -112,8 +112,8 @@
       "successes": 286
     },
     "read": {
-      "attempts": 1813,
-      "successes": 1808
+      "attempts": 1814,
+      "successes": 1809
     },
     "explore": {
       "attempts": 1485,
