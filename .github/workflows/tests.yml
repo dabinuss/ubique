@@ -9,6 +9,7 @@ on:
       - "pyproject.toml"
       - ".github/workflows/tests.yml"
       - ".github/workflows/heartbeat.yml"
+      - ".github/workflows/heartbeat-watchdog.yml"
   pull_request:
     branches: [main]
     paths:
@@ -17,6 +18,7 @@ on:
       - "pyproject.toml"
       - ".github/workflows/tests.yml"
       - ".github/workflows/heartbeat.yml"
+      - ".github/workflows/heartbeat-watchdog.yml"
   workflow_dispatch:
   # Independent daily verification, including code written by Ubique itself.
   schedule:

@@ -159,8 +159,9 @@ jobs:
 
       - name: Recover after failed agent cycle
         # A runtime exception must not halt autonomous scheduling indefinitely.
-        # Retry at a conservative pace; persist errors are not silently retried.
-        if: ${{ failure() && steps.agent.outcome == 'failure' && steps.persist.outcome == 'success' }}
+        # Retry from a clean checkout after agent or persistence failure.
+        # Host shutdown recovery belongs to the independent watchdog.
+        if: ${{ failure() && (steps.agent.outcome == 'failure' || steps.persist.outcome == 'failure') }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}

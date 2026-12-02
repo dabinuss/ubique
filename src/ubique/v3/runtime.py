@@ -238,17 +238,20 @@ class UbiqueV3:
                  "hypothesis":pending.get("question",focus),
                  "source_ids":pending.get("source_ids",[])},
                 .77, source="curiosity"))
-        if generation % 17 == 0 or "experiment" not in self.history[-40:]:
-            reviewed={e.get("data",{}).get("claim_id") for e in
-                      self.journal.recent("claim_review",limit=100)}
-            pending_claim=next((c for c in reversed(list(self.world.claims.values()))
-                if c.get("status") in {"HYPOTHESIS","INFERRED","DISPUTED"}
-                and c["id"] not in reviewed
-                and not c["statement"].startswith(("Open question:","Two passages share"))),None)
+        last_review=self.journal.recent("claim_review",limit=1)
+        review_age=generation-int(last_review[-1].get("generation") or 0) if last_review else generation
+        if generation % 17 == 0 or review_age>=20:
+            reviewed={e.get("data",{}).get("claim_id"):int(e.get("generation") or 0)
+                      for e in self.journal.events() if e["kind"]=="claim_review"}
+            pending=[c for c in self.world.claims.values()
+                     if c.get("status") in {"HYPOTHESIS","INFERRED","DISPUTED","CORROBORATED"}
+                     and generation-reviewed.get(c["id"],-1000)>=100
+                     and not c["statement"].startswith(("Open question:","Two passages share"))]
+            pending_claim=min(pending,key=lambda c:reviewed.get(c["id"],-1000),default=None)
             if pending_claim:
                 candidates.append(Candidate("experiment","Revisit an existing claim",
                     {"experiment_type":"review_claim","claim_id":pending_claim["id"],
-                     "hypothesis":pending_claim["statement"]},.82,source="epistemic_curiosity"))
+                     "hypothesis":pending_claim["statement"]},.82+min(.9,max(0,review_age-20)*.012),source="epistemic_curiosity"))
         if generation % 13 == 0 or "question" not in self.history[-40:]:
             candidates.append(Candidate("question",
                 "Compare distinct books and leave an open question",
@@ -434,7 +437,13 @@ class UbiqueV3:
                 "claim_reviews":sum(1 for e in self.journal.events() if e["kind"]=="claim_review"),
                 "informative_experiments":sum(1 for e in self.journal.events()
                     if e["kind"]=="experiment_observation" and e["data"].get("informative")),
-                "cortex":{"nodes":len(self.cortex.nodes),
+                "last_experiment_informative":result.payload.get("informative")
+                     if chosen.kind=="experiment" else previous.get("last_experiment_informative"),
+                 "performed_local_experiments":sum(1 for e in self.journal.events()
+                     if e["kind"]=="experiment_observation" and e["data"].get("performed")),
+                 "belief_revisions":sum(1 for e in self.journal.events()
+                     if e["kind"]=="claim_review" and e["data"].get("revised")),
+                 "cortex":{"nodes":len(self.cortex.nodes),
                           "synapses":len(self.cortex.edges),
                           "active":sum(n.activation>.05 for n in self.cortex.nodes.values()),
                           "archived_synapses":sum(e.archived for e in self.cortex.edges.values())},

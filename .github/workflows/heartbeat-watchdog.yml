@@ -46,6 +46,14 @@ jobs:
                       finished = datetime.fromisoformat(value)
                       age_minutes = (datetime.now(timezone.utc) - finished).total_seconds() / 60
                       stale = age_minutes > 22
+                      if str(data.get("last_result", "")).startswith("v3_failed:"):
+                          stale = stale or age_minutes > 5
+                      try:
+                          pulse = json.loads(Path("state/pulse.json").read_text(encoding="utf-8"))
+                          if pulse.get("should_continue") is True:
+                              stale = stale or age_minutes > 15
+                      except (OSError, ValueError):
+                          pass
               except Exception:
                   stale = True
 

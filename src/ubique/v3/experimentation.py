@@ -23,7 +23,7 @@ def run_local_experiment(spec: dict, ctx: dict) -> dict:
     hypothesis = str(spec.get("hypothesis") or spec.get("question") or "").strip()
     generation = ctx.get("generation")
     episodes = [e for e in reversed(ctx["hippocampus"].all_episodes())
-                if e.get("epistemic_status") == "source_passage"][:120]
+                if e.get("epistemic_status") == "source_passage" and e.get("id")]
     ranked = _source_matches(episodes, hypothesis)
     preferred = set(spec.get("source_ids") or [])
     if preferred:
@@ -39,13 +39,17 @@ def run_local_experiment(spec: dict, ctx: dict) -> dict:
     if kind=="review_claim" and spec.get("claim_id") in ctx["world"].claims:
         claim=ctx["world"].claims[spec["claim_id"]]
         ranked=_source_matches(episodes,claim["statement"])
-        review=ctx["world"].review(spec["claim_id"],ranked[:8],generation=generation)
+        known=set(claim.get("source_refs",[])) | set(claim.get("counter_refs",[]))
+        selected={e["id"]:e for e in ranked[:24]}
+        selected.update({e["id"]:e for e in episodes if e["id"] in known})
+        review=ctx["world"].review(spec["claim_id"],list(selected.values()),generation=generation)
         outcome.update({"status":review["status"],"review":review,
                         "evidence_ids":list(dict.fromkeys(review["supporting"]+review["opposing"])),
                         "next_question":"Which independent observation could resolve this claim?"})
     elif kind in {"source_disagreement", "compare_sources", "counterexample", "contrast"}:
-        for a in ranked[:24]:
-            for b in ranked[:48]:
+        best = None
+        for a in ranked[:16]:
+            for b in ranked[:32]:
                 if a.get("source") == b.get("source"):
                     continue
                 result = compare_sources(a, b)
@@ -53,8 +57,18 @@ def run_local_experiment(spec: dict, ctx: dict) -> dict:
                     continue
                 assessments = [assess(hypothesis, [ep]).as_dict()
                                for ep in (a, b)] if hypothesis else []
+                score = (result.get("bridge_quality") == "source_linked",
+                         sum(a.get("verdict") in {"plausible","directly_supported","contested"}
+                             for a in assessments))
+                if best is None or score > best[0]:
+                    best = (score, result, assessments)
+            if best and best[0] == (True, 2):
+                break
+        if best:
+                _, result, assessments = best
                 outcome.update({
                     "status": "observed_comparison",
+                    "bridge_quality": result.get("bridge_quality"),
                     "evidence_ids": result["source_ids"],
                     "observation": result["passages"],
                     "assessments": assessments,
@@ -62,9 +76,6 @@ def run_local_experiment(spec: dict, ctx: dict) -> dict:
                     "next_question": "Which new independent source could distinguish these interpretations?",
                     "interpretation": "The passages raise a testable comparison; disagreement is not established.",
                 })
-                break
-            if outcome["evidence_ids"]:
-                break
     else:
         cues = content_terms(hypothesis or str(spec.get("target", "")), 8)
         if not cues and ranked:
@@ -81,11 +92,21 @@ def run_local_experiment(spec: dict, ctx: dict) -> dict:
             "next_question": "What observation could disconfirm the proposed link?",
             "interpretation": "Retrieved memories are leads, not proof of a hypothesis.",
         })
-    outcome["informative"] = bool(outcome["evidence_ids"]) and (
-        outcome["status"] in {"observed_associations","textual_support","possible_conflict"}
-        or (outcome["status"]=="observed_comparison" and
-            any(a.get("verdict") in {"plausible","directly_supported","contested"}
-                for a in outcome.get("assessments",[]))))
+    review = outcome.get("review", {})
+    relevant = any(a.get("verdict") in {"plausible","directly_supported","contested"}
+                   for a in outcome.get("assessments",[]))
+    outcome["relevant_observation"] = bool(outcome["evidence_ids"]) and (
+        relevant or outcome.get("bridge_quality") == "source_linked"
+        or outcome["status"] in {"textual_support","textual_corroboration","possible_conflict"})
+    signature = (kind, " ".join(hypothesis.casefold().split()),
+                 tuple(sorted(outcome["evidence_ids"])), outcome["status"])
+    repeated = any(
+        (d.get("kind")," ".join(str(d.get("hypothesis","")).casefold().split()),
+         tuple(sorted(d.get("evidence_ids",[]))),d.get("status")) == signature
+        for event in ctx["hippocampus"].journal.events() if event["kind"]=="experiment_observation"
+        for d in [event["data"]])
+    outcome["informative"] = bool(review.get("revised") or review.get("new_evidence_ids")
+        or (outcome["relevant_observation"] and not repeated and kind!="review_claim"))
     ctx["hippocampus"].journal.append("experiment_observation", outcome,
                                        generation=generation)
     return outcome
