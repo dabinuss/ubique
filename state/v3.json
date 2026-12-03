@@ -1,20 +1,20 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-03T13:19:48.055479+00:00",
-  "generation": 10592,
-  "focus": "A Treatise of Human Nature",
-  "last_action": "read",
+  "timestamp": "2026-12-03T13:24:01.757252+00:00",
+  "generation": 10593,
+  "focus": "Psychology of the Unconscious",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
+  "last_action_detail": "observed_comparison",
   "last_provider": null,
   "last_provider_generation": 10591,
   "last_search_generation": 10580,
   "last_successful_search_generation": 10580,
   "claim_reviews": 8,
-  "informative_experiments": 1,
-  "last_experiment_informative": false,
-  "performed_local_experiments": 610,
+  "informative_experiments": 2,
+  "last_experiment_informative": true,
+  "performed_local_experiments": 611,
   "belief_revisions": 0,
   "cortex": {
     "nodes": 16541,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 68336,
+    "events": 68341,
     "segments": 2372,
     "compressed_snapshot": true,
     "snapshot_events": 68308
@@ -56,22 +56,6 @@
       "novelty": 0.04460303300624443,
       "conflict": 0,
       "score": 0.872042818911686
-    },
-    {
-      "node_id": "concept:e0f895872d65b2528fee",
-      "label": "knowledge",
-      "activation": 1.0,
-      "novelty": 0.03988035892323031,
-      "conflict": 0,
-      "score": 0.8707676969092721
-    },
-    {
-      "node_id": "concept:2331eb33ce2c3766148e",
-      "label": "philosophy",
-      "activation": 1.0,
-      "novelty": 0.0361794500723589,
-      "conflict": 0,
-      "score": 0.869768451519537
     },
     {
       "node_id": "concept:53e5e7c5a884893739c4",
@@ -98,12 +82,28 @@
       "score": 0.8622512194105141
     },
     {
-      "node_id": "concept:c8394cb5ab57ced28cc0",
-      "label": "stumpf",
+      "node_id": "concept:c1132a78fd64f668390d",
+      "label": "correlated",
       "activation": 0.46,
-      "novelty": 0.6493506493506493,
+      "novelty": 0.7117437722419929,
       "conflict": 0,
-      "score": 0.7545246753246754
+      "score": 0.7713708185053381
+    },
+    {
+      "node_id": "concept:873f8161e2c69fa3f015",
+      "label": "involve",
+      "activation": 0.46,
+      "novelty": 0.5025125628140703,
+      "conflict": 0,
+      "score": 0.714878391959799
+    },
+    {
+      "node_id": "concept:d0a3630555bbec7fc05a",
+      "label": "required",
+      "activation": 0.46,
+      "novelty": 0.4338394793926248,
+      "conflict": 0,
+      "score": 0.6963366594360088
     }
   ],
   "skills": {
@@ -132,8 +132,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 612,
-      "successes": 610
+      "attempts": 613,
+      "successes": 611
     },
     "question": {
       "attempts": 458,
