@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-02T13:35:45.959282+00:00",
-  "generation": 10585,
+  "timestamp": "2026-12-03T02:03:12.444640+00:00",
+  "generation": 10586,
   "focus": "Mental Evolution in Man: Origin of Human Faculty",
-  "last_action": "consolidate",
-  "last_action_success": true,
-  "last_action_detail": "nrem consolidation",
-  "last_provider": null,
-  "last_provider_generation": 10580,
+  "last_action": "evolve",
+  "last_action_success": false,
+  "last_action_detail": "{\"accepted\": false, \"title\": \"Fix SemanticLearner fallback journal append syntax error\", \"summary\": \"Fixes a truncated line in the fallback exploratory question block of src/ubique/v3/semantics.py, completing the journal.append call so that observations record correctly.\", \"branch\": null, \"pr_url\": null, \"commit_sha\": null, \"reason\": \"candidate tests failed:\\n*** Error compiling 'src/ubique/v3/sem",
+  "last_provider": "gemini",
+  "last_provider_generation": 10586,
   "last_search_generation": 10580,
   "last_successful_search_generation": 10580,
   "claim_reviews": 7,
@@ -17,14 +17,14 @@
   "performed_local_experiments": 609,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16540,
-    "synapses": 137008,
+    "nodes": 16541,
+    "synapses": 137014,
     "active": 120,
     "archived_synapses": 62972
   },
   "memory": {
-    "episodes": 7028,
-    "claims": 9312,
+    "episodes": 7030,
+    "claims": 9314,
     "stances": 54,
     "interests": 161,
     "associative_comparisons": 5789,
@@ -32,22 +32,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9312,
-    "with_evidence_refs": 8091,
-    "without_evidence_refs": 1221,
+    "total": 9314,
+    "with_evidence_refs": 8092,
+    "without_evidence_refs": 1222,
     "source_claims": 2016,
-    "hypotheses": 7165,
+    "hypotheses": 7167,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 68288,
+    "events": 68300,
     "segments": 2370,
     "compressed_snapshot": true,
     "snapshot_events": 68147
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2876,
+  "evidence_reviews": 2878,
   "workspace": [
     {
       "node_id": "concept:ae835b22fe866b40",
@@ -77,9 +77,9 @@
       "node_id": "concept:53e5e7c5a884893739c4",
       "label": "experience",
       "activation": 1.0,
-      "novelty": 0.0317359568390987,
+      "novelty": 0.0316906987799081,
       "conflict": 0,
-      "score": 0.8685687083465568
+      "score": 0.8685564886705752
     },
     {
       "node_id": "concept:8974969f9f1dd713",
@@ -101,9 +101,9 @@
       "node_id": "concept:c8394cb5ab57ced28cc0",
       "label": "stumpf",
       "activation": 0.46,
-      "novelty": 0.8163265306122448,
+      "novelty": 0.7874015748031495,
       "conflict": 0,
-      "score": 0.7996081632653061
+      "score": 0.7917984251968504
     }
   ],
   "skills": {
@@ -128,7 +128,7 @@
       "successes": 1632
     },
     "evolve": {
-      "attempts": 96,
+      "attempts": 97,
       "successes": 56
     },
     "experiment": {
