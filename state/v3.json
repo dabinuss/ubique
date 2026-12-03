@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-03T02:03:12.444640+00:00",
-  "generation": 10586,
-  "focus": "Mental Evolution in Man: Origin of Human Faculty",
-  "last_action": "evolve",
-  "last_action_success": false,
-  "last_action_detail": "{\"accepted\": false, \"title\": \"Fix SemanticLearner fallback journal append syntax error\", \"summary\": \"Fixes a truncated line in the fallback exploratory question block of src/ubique/v3/semantics.py, completing the journal.append call so that observations record correctly.\", \"branch\": null, \"pr_url\": null, \"commit_sha\": null, \"reason\": \"candidate tests failed:\\n*** Error compiling 'src/ubique/v3/sem",
-  "last_provider": "gemini",
+  "timestamp": "2026-12-03T02:19:08.371090+00:00",
+  "generation": 10587,
+  "focus": "The Physical Basis of Mind",
+  "last_action": "explore",
+  "last_action_success": true,
+  "last_action_detail": "Recombined existing memories",
+  "last_provider": null,
   "last_provider_generation": 10586,
   "last_search_generation": 10580,
   "last_successful_search_generation": 10580,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 68300,
+    "events": 68304,
     "segments": 2370,
     "compressed_snapshot": true,
     "snapshot_events": 68147
@@ -77,9 +77,9 @@
       "node_id": "concept:53e5e7c5a884893739c4",
       "label": "experience",
       "activation": 1.0,
-      "novelty": 0.0316906987799081,
+      "novelty": 0.03164556962025317,
       "conflict": 0,
-      "score": 0.8685564886705752
+      "score": 0.8685443037974685
     },
     {
       "node_id": "concept:8974969f9f1dd713",
@@ -101,9 +101,9 @@
       "node_id": "concept:c8394cb5ab57ced28cc0",
       "label": "stumpf",
       "activation": 0.46,
-      "novelty": 0.7874015748031495,
+      "novelty": 0.7604562737642586,
       "conflict": 0,
-      "score": 0.7917984251968504
+      "score": 0.78452319391635
     }
   ],
   "skills": {
@@ -116,8 +116,8 @@
       "successes": 1809
     },
     "explore": {
-      "attempts": 1485,
-      "successes": 1466
+      "attempts": 1486,
+      "successes": 1467
     },
     "consolidate": {
       "attempts": 2211,
