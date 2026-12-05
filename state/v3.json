@@ -1,20 +1,20 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-05T23:36:03.082259+00:00",
-  "generation": 10658,
-  "focus": "George Croom Robertson",
-  "last_action": "explore",
+  "timestamp": "2026-12-05T23:40:31.074750+00:00",
+  "generation": 10659,
+  "focus": "Philosophy of mind",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "Recombined existing memories",
-  "last_provider": null,
-  "last_provider_generation": 10654,
+  "last_action_detail": "inconclusive",
+  "last_provider": "gemini",
+  "last_provider_generation": 10659,
   "last_search_generation": 10649,
   "last_successful_search_generation": 10649,
-  "claim_reviews": 11,
+  "claim_reviews": 12,
   "informative_experiments": 6,
-  "last_experiment_informative": true,
-  "performed_local_experiments": 618,
+  "last_experiment_informative": false,
+  "performed_local_experiments": 619,
   "belief_revisions": 0,
   "cortex": {
     "nodes": 16575,
@@ -25,10 +25,10 @@
   "memory": {
     "episodes": 7058,
     "claims": 9368,
-    "stances": 55,
+    "stances": 56,
     "interests": 167,
     "associative_comparisons": 5821,
-    "screened_interpretations": 72,
+    "screened_interpretations": 73,
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
@@ -41,13 +41,13 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 68819,
-    "segments": 2391,
+    "events": 68827,
+    "segments": 2392,
     "compressed_snapshot": true,
     "snapshot_events": 68800
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2895,
+  "evidence_reviews": 2896,
   "workspace": [
     {
       "node_id": "concept:54476ce93ea4a148",
@@ -69,41 +69,41 @@
       "node_id": "concept:b2fd5cdba2b1484db46c",
       "label": "army",
       "activation": 0.46,
-      "novelty": 0.9174311926605504,
+      "novelty": 0.8810572687224669,
       "conflict": 0,
-      "score": 0.8269064220183486
+      "score": 0.8170854625550661
     },
     {
       "node_id": "concept:37af3a4e2efc11a9a795",
       "label": "comprehends",
       "activation": 0.46,
-      "novelty": 0.9174311926605504,
+      "novelty": 0.8810572687224669,
       "conflict": 0,
-      "score": 0.8269064220183486
+      "score": 0.8170854625550661
     },
     {
       "node_id": "concept:e97166b54500da3a32ea",
       "label": "enable",
-      "activation": 0.46,
-      "novelty": 0.7352941176470589,
-      "conflict": 0,
-      "score": 0.777729411764706
-    },
-    {
-      "node_id": "concept:ba2222804ec2a067dc68",
-      "label": "incurably",
       "activation": 0.46,
       "novelty": 0.7117437722419929,
       "conflict": 0,
       "score": 0.7713708185053381
     },
     {
+      "node_id": "concept:ba2222804ec2a067dc68",
+      "label": "incurably",
+      "activation": 0.46,
+      "novelty": 0.6896551724137931,
+      "conflict": 0,
+      "score": 0.7654068965517242
+    },
+    {
       "node_id": "concept:f480ffb2979d188849ef",
       "label": "uses",
       "activation": 0.46,
-      "novelty": 0.5970149253731344,
+      "novelty": 0.5813953488372093,
       "conflict": 0,
-      "score": 0.7403940298507463
+      "score": 0.7361767441860465
     }
   ],
   "skills": {
@@ -132,8 +132,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 620,
-      "successes": 618
+      "attempts": 621,
+      "successes": 619
     },
     "question": {
       "attempts": 462,
@@ -144,5 +144,5 @@
       "successes": 11
     }
   },
-  "active_stances": 58
+  "active_stances": 59
 }
