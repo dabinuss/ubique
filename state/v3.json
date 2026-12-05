@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-05T23:31:46.181686+00:00",
-  "generation": 10657,
-  "focus": "George Henry Lewes",
-  "last_action": "read",
+  "timestamp": "2026-12-05T23:36:03.082259+00:00",
+  "generation": 10658,
+  "focus": "George Croom Robertson",
+  "last_action": "explore",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
+  "last_action_detail": "Recombined existing memories",
   "last_provider": null,
   "last_provider_generation": 10654,
   "last_search_generation": 10649,
@@ -20,7 +20,7 @@
     "nodes": 16575,
     "synapses": 137613,
     "active": 120,
-    "archived_synapses": 63195
+    "archived_synapses": 63229
   },
   "memory": {
     "episodes": 7058,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 68815,
+    "events": 68819,
     "segments": 2391,
     "compressed_snapshot": true,
     "snapshot_events": 68800
@@ -49,6 +49,14 @@
   "migration": "v3_snapshot_and_deltas",
   "evidence_reviews": 2895,
   "workspace": [
+    {
+      "node_id": "concept:54476ce93ea4a148",
+      "label": "distinguish",
+      "activation": 1.0,
+      "novelty": 0.03988035892323031,
+      "conflict": 0,
+      "score": 0.8707676969092721
+    },
     {
       "node_id": "concept:2331eb33ce2c3766148e",
       "label": "philosophy",
@@ -58,52 +66,44 @@
       "score": 0.869596587879865
     },
     {
-      "node_id": "concept:2567a0f3a4071af8c105",
-      "label": "naturalist",
+      "node_id": "concept:b2fd5cdba2b1484db46c",
+      "label": "army",
       "activation": 0.46,
-      "novelty": 0.5390835579514824,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.7247525606469003
+      "score": 0.8269064220183486
     },
     {
-      "node_id": "concept:bec4ffaa14c6316d298b",
-      "label": "descent",
+      "node_id": "concept:37af3a4e2efc11a9a795",
+      "label": "comprehends",
       "activation": 0.46,
-      "novelty": 0.4098360655737705,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.6898557377049181
+      "score": 0.8269064220183486
     },
     {
-      "node_id": "concept:1754dbdddb7f54dbe8a9",
-      "label": "applies",
+      "node_id": "concept:e97166b54500da3a32ea",
+      "label": "enable",
       "activation": 0.46,
-      "novelty": 0.37523452157598497,
+      "novelty": 0.7352941176470589,
       "conflict": 0,
-      "score": 0.6805133208255161
+      "score": 0.777729411764706
     },
     {
-      "node_id": "concept:65045134064dd4d90566",
-      "label": "selection",
+      "node_id": "concept:ba2222804ec2a067dc68",
+      "label": "incurably",
       "activation": 0.46,
-      "novelty": 0.36900369003690037,
+      "novelty": 0.7117437722419929,
       "conflict": 0,
-      "score": 0.6788309963099632
+      "score": 0.7713708185053381
     },
     {
-      "node_id": "concept:41ffd8b76afc92a65758",
-      "label": "details",
+      "node_id": "concept:f480ffb2979d188849ef",
+      "label": "uses",
       "activation": 0.46,
-      "novelty": 0.3629764065335753,
+      "novelty": 0.5970149253731344,
       "conflict": 0,
-      "score": 0.6772036297640653
-    },
-    {
-      "node_id": "concept:2fe1d615f7fb24b99fb8",
-      "label": "adaptation",
-      "activation": 0.46,
-      "novelty": 0.34602076124567477,
-      "conflict": 0,
-      "score": 0.6726256055363322
+      "score": 0.7403940298507463
     }
   ],
   "skills": {
@@ -116,8 +116,8 @@
       "successes": 1816
     },
     "explore": {
-      "attempts": 1501,
-      "successes": 1482
+      "attempts": 1502,
+      "successes": 1483
     },
     "consolidate": {
       "attempts": 2229,
