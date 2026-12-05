@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-05T03:17:35.009362+00:00",
-  "generation": 10626,
-  "focus": "Psychology: Briefer Course",
-  "last_action": "search",
+  "timestamp": "2026-12-05T03:21:48.990813+00:00",
+  "generation": 10627,
+  "focus": "The Principles of Psychology",
+  "last_action": "explore",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
-  "last_provider": "groq",
+  "last_action_detail": "Recombined existing memories",
+  "last_provider": null,
   "last_provider_generation": 10626,
   "last_search_generation": 10626,
   "last_successful_search_generation": 10626,
@@ -17,10 +17,10 @@
   "performed_local_experiments": 615,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16566,
+    "nodes": 16568,
     "synapses": 137399,
     "active": 120,
-    "archived_synapses": 62911
+    "archived_synapses": 62915
   },
   "memory": {
     "episodes": 7045,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 68601,
+    "events": 68605,
     "segments": 2381,
     "compressed_snapshot": true,
     "snapshot_events": 68470
@@ -50,12 +50,20 @@
   "evidence_reviews": 2890,
   "workspace": [
     {
-      "node_id": "concept:ff6d7c8948492bd2",
-      "label": "issue",
+      "node_id": "concept:ca52e7d1c18961a8c5b3",
+      "label": "united",
       "activation": 1.0,
-      "novelty": 0.041211621677313,
+      "novelty": 0.2577319587628866,
       "conflict": 0,
-      "score": 0.8711271378528747
+      "score": 0.9295876288659795
+    },
+    {
+      "node_id": "concept:dfd34a31322c29f8",
+      "label": "concepts",
+      "activation": 1.0,
+      "novelty": 0.15515903801396433,
+      "conflict": 0,
+      "score": 0.9018929402637703
     },
     {
       "node_id": "concept:2331eb33ce2c3766148e",
@@ -66,44 +74,36 @@
       "score": 0.869596587879865
     },
     {
-      "node_id": "concept:3f8b4464a99de3dc8c5c",
-      "label": "religious",
+      "node_id": "concept:64b218956223eb12d13e",
+      "label": "principles",
       "activation": 1.0,
-      "novelty": 0.03300874731803928,
+      "novelty": 0.027427317608337904,
       "conflict": 0,
-      "score": 0.8689123617758707
+      "score": 0.8674053757542513
     },
     {
-      "node_id": "concept:ac32f27ba7a1346f43c0",
-      "label": "cognition",
-      "activation": 1.0,
-      "novelty": 0.0286286859433152,
+      "node_id": "concept:73c7d1c502152bead8bb",
+      "label": "thinkers",
+      "activation": 0.46,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.8677297452046953
+      "score": 0.837573205741627
     },
     {
-      "node_id": "concept:5a2a957b269e8f0f",
-      "label": "external",
-      "activation": 1.0,
-      "novelty": 0.021404109589041095,
+      "node_id": "concept:c2afdd38565b01f278bc",
+      "label": "august",
+      "activation": 0.46,
+      "novelty": 0.7874015748031495,
       "conflict": 0,
-      "score": 0.865779109589041
+      "score": 0.7917984251968504
     },
     {
-      "node_id": "concept:31e73ca869764686",
-      "label": "nature",
-      "activation": 1.0,
-      "novelty": 0.008285004142502071,
+      "node_id": "concept:30adc606fce3d6b75837",
+      "label": "leading",
+      "activation": 0.46,
+      "novelty": 0.6309148264984227,
       "conflict": 0,
-      "score": 0.8622369511184755
-    },
-    {
-      "node_id": "concept:1c48f6310f1c849b4ac3",
-      "label": "mind",
-      "activation": 1.0,
-      "novelty": 0.0066152879304071715,
-      "conflict": 0,
-      "score": 0.86178612774121
+      "score": 0.7495470031545741
     }
   ],
   "skills": {
@@ -116,8 +116,8 @@
       "successes": 1813
     },
     "explore": {
-      "attempts": 1494,
-      "successes": 1475
+      "attempts": 1495,
+      "successes": 1476
     },
     "consolidate": {
       "attempts": 2220,
