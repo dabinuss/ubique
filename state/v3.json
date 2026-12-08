@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-08T03:04:08.474384+00:00",
-  "generation": 10722,
-  "focus": "Ross the Boss",
-  "last_action": "read",
+  "timestamp": "2026-12-08T03:08:51.761675+00:00",
+  "generation": 10723,
+  "focus": "Mental Evolution in Man: Origin of Human Faculty",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
-  "last_provider": "gemini",
+  "last_action_detail": "nrem consolidation",
+  "last_provider": null,
   "last_provider_generation": 10722,
   "last_search_generation": 10718,
   "last_successful_search_generation": 10718,
@@ -17,10 +17,10 @@
   "performed_local_experiments": 627,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16614,
-    "synapses": 138247,
+    "nodes": 16615,
+    "synapses": 138295,
     "active": 120,
-    "archived_synapses": 63421
+    "archived_synapses": 63407
   },
   "memory": {
     "episodes": 7085,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 69275,
+    "events": 69280,
     "segments": 2410,
     "compressed_snapshot": true,
     "snapshot_events": 69123
@@ -66,20 +66,20 @@
       "score": 0.901033434650456
     },
     {
-      "node_id": "concept:0e0b1daa1aba5ebe",
-      "label": "question",
-      "activation": 1.0,
-      "novelty": 0.036120642947444465,
-      "conflict": 0,
-      "score": 0.86975257359581
-    },
-    {
       "node_id": "concept:2331eb33ce2c3766148e",
       "label": "philosophy",
       "activation": 1.0,
       "novelty": 0.035373187124159884,
       "conflict": 0,
       "score": 0.8695507605235233
+    },
+    {
+      "node_id": "concept:53e5e7c5a884893739c4",
+      "label": "experience",
+      "activation": 1.0,
+      "novelty": 0.031113876789047916,
+      "conflict": 0,
+      "score": 0.868400746733043
     },
     {
       "node_id": "concept:64b218956223eb12d13e",
@@ -90,20 +90,20 @@
       "score": 0.8673509392866867
     },
     {
-      "node_id": "concept:73c7d1c502152bead8bb",
-      "label": "thinkers",
-      "activation": 0.46,
-      "novelty": 0.6688963210702341,
+      "node_id": "concept:31e73ca869764686",
+      "label": "nature",
+      "activation": 1.0,
+      "novelty": 0.008245042668095807,
       "conflict": 0,
-      "score": 0.7598020066889632
+      "score": 0.8622261615203859
     },
     {
-      "node_id": "concept:c2afdd38565b01f278bc",
-      "label": "august",
+      "node_id": "concept:b67cb6216c0399212062",
+      "label": "obligatory",
       "activation": 0.46,
-      "novelty": 0.56657223796034,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.7321745042492918
+      "score": 0.8269064220183486
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1497
     },
     "consolidate": {
-      "attempts": 2246,
-      "successes": 2246
+      "attempts": 2247,
+      "successes": 2247
     },
     "connect": {
       "attempts": 1661,
