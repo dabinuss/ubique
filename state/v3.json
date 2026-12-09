@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T13:37:09.684231+00:00",
-  "generation": 10822,
-  "focus": "The Varieties of Religious Experience: A Study in Human Nature",
-  "last_action": "explore",
-  "last_action_success": true,
-  "last_action_detail": "Recombined existing memories",
+  "timestamp": "2026-12-09T13:42:32.729528+00:00",
+  "generation": 10823,
+  "focus": "Mental Evolution in Man: Origin of Human Faculty",
+  "last_action": "evolve",
+  "last_action_success": false,
+  "last_action_detail": "{\"accepted\": false, \"title\": \"Fix SemanticLearner fallback journal append syntax error\", \"summary\": \"Completes the truncated journal append call in the fallback exploratory question block of src/ubique/v3/semantics.py, ensuring observations record correctly without compilation errors.\", \"branch\": null, \"pr_url\": null, \"commit_sha\": null, \"reason\": \"candidate tests failed:\\n*** Error compiling 'src",
   "last_provider": null,
   "last_provider_generation": 10818,
   "last_search_generation": 10810,
@@ -20,7 +20,7 @@
     "nodes": 16695,
     "synapses": 139289,
     "active": 120,
-    "archived_synapses": 63665
+    "archived_synapses": 63707
   },
   "memory": {
     "episodes": 7124,
@@ -41,8 +41,8 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 69991,
-    "segments": 2441,
+    "events": 69997,
+    "segments": 2442,
     "compressed_snapshot": true,
     "snapshot_events": 69940
   },
@@ -93,17 +93,17 @@
       "node_id": "concept:3a67900d36c35296c536",
       "label": "fervency",
       "activation": 0.46,
-      "novelty": 0.9569377990430623,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.837573205741627
+      "score": 0.8269064220183486
     },
     {
       "node_id": "concept:ead6ef03d61ee60c533d",
       "label": "ghost",
       "activation": 0.46,
-      "novelty": 0.9569377990430623,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.837573205741627
+      "score": 0.8269064220183486
     }
   ],
   "skills": {
@@ -128,7 +128,7 @@
       "successes": 1677
     },
     "evolve": {
-      "attempts": 97,
+      "attempts": 98,
       "successes": 56
     },
     "experiment": {
