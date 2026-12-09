@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T11:30:08.105592+00:00",
-  "generation": 10807,
+  "timestamp": "2026-12-09T11:34:03.379110+00:00",
+  "generation": 10808,
   "focus": "Psychology: Briefer Course",
-  "last_action": "connect",
+  "last_action": "read",
   "last_action_success": true,
-  "last_action_detail": "Formed tentative analogy",
-  "last_provider": null,
-  "last_provider_generation": 10802,
+  "last_action_detail": "Read 8000 source characters",
+  "last_provider": "gemini",
+  "last_provider_generation": 10808,
   "last_search_generation": 10787,
   "last_successful_search_generation": 10787,
   "claim_reviews": 20,
@@ -17,32 +17,32 @@
   "performed_local_experiments": 640,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16684,
-    "synapses": 139221,
+    "nodes": 16686,
+    "synapses": 139251,
     "active": 120,
     "archived_synapses": 63657
   },
   "memory": {
-    "episodes": 7116,
-    "claims": 9459,
+    "episodes": 7117,
+    "claims": 9462,
     "stances": 58,
     "interests": 179,
-    "associative_comparisons": 5879,
+    "associative_comparisons": 5881,
     "screened_interpretations": 75,
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9459,
-    "with_evidence_refs": 8213,
+    "total": 9462,
+    "with_evidence_refs": 8216,
     "without_evidence_refs": 1246,
-    "source_claims": 2043,
-    "hypotheses": 7285,
+    "source_claims": 2044,
+    "hypotheses": 7287,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 69874,
-    "segments": 2436,
+    "events": 69885,
+    "segments": 2437,
     "compressed_snapshot": true,
     "snapshot_events": 69776
   },
@@ -61,49 +61,49 @@
       "node_id": "concept:ec047e55b2de9703904b",
       "label": "benefaction",
       "activation": 0.46,
-      "novelty": 0.7117437722419929,
+      "novelty": 0.6896551724137931,
       "conflict": 0,
-      "score": 0.7713708185053381
+      "score": 0.7654068965517242
     },
     {
       "node_id": "concept:94f27031fad001fcc75f",
       "label": "acted",
-      "activation": 0.46,
-      "novelty": 0.6309148264984227,
-      "conflict": 0,
-      "score": 0.7495470031545741
-    },
-    {
-      "node_id": "concept:6d132a4feb66bf25ade1",
-      "label": "entertaining",
       "activation": 0.46,
       "novelty": 0.6134969325153374,
       "conflict": 0,
       "score": 0.7448441717791412
     },
     {
-      "node_id": "concept:df82d7244147796b6a64",
-      "label": "sentiment",
+      "node_id": "concept:6d132a4feb66bf25ade1",
+      "label": "entertaining",
       "activation": 0.46,
       "novelty": 0.5970149253731344,
       "conflict": 0,
       "score": 0.7403940298507463
     },
     {
+      "node_id": "concept:df82d7244147796b6a64",
+      "label": "sentiment",
+      "activation": 0.46,
+      "novelty": 0.5813953488372093,
+      "conflict": 0,
+      "score": 0.7361767441860465
+    },
+    {
       "node_id": "concept:1d0fea39ec33ff7543f3",
       "label": "party",
       "activation": 0.46,
-      "novelty": 0.5390835579514824,
+      "novelty": 0.5263157894736842,
       "conflict": 0,
-      "score": 0.7247525606469003
+      "score": 0.7213052631578948
     },
     {
       "node_id": "concept:4b529ac375b4217be17f",
       "label": "friendship",
       "activation": 0.46,
-      "novelty": 0.5025125628140703,
+      "novelty": 0.49140049140049136,
       "conflict": 0,
-      "score": 0.714878391959799
+      "score": 0.7118781326781327
     }
   ],
   "skills": {
@@ -112,8 +112,8 @@
       "successes": 295
     },
     "read": {
-      "attempts": 1832,
-      "successes": 1827
+      "attempts": 1833,
+      "successes": 1828
     },
     "explore": {
       "attempts": 1532,
