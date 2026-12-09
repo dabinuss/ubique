@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T04:03:28.343271+00:00",
-  "generation": 10755,
+  "timestamp": "2026-12-09T04:19:27.086948+00:00",
+  "generation": 10756,
   "focus": "Psychology: Briefer Course",
-  "last_action": "consolidate",
+  "last_action": "connect",
   "last_action_success": true,
-  "last_action_detail": "nrem consolidation",
-  "last_provider": null,
-  "last_provider_generation": 10750,
+  "last_action_detail": "Formed tentative analogy",
+  "last_provider": "gemini",
+  "last_provider_generation": 10756,
   "last_search_generation": 10741,
   "last_successful_search_generation": 10741,
   "claim_reviews": 17,
@@ -17,37 +17,37 @@
   "performed_local_experiments": 632,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16644,
-    "synapses": 138713,
+    "nodes": 16646,
+    "synapses": 138715,
     "active": 120,
     "archived_synapses": 63627
   },
   "memory": {
-    "episodes": 7096,
-    "claims": 9429,
-    "stances": 57,
+    "episodes": 7097,
+    "claims": 9431,
+    "stances": 58,
     "interests": 176,
     "associative_comparisons": 5859,
-    "screened_interpretations": 74,
+    "screened_interpretations": 75,
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9429,
+    "total": 9431,
     "with_evidence_refs": 8187,
-    "without_evidence_refs": 1242,
+    "without_evidence_refs": 1244,
     "source_claims": 2037,
-    "hypotheses": 7261,
+    "hypotheses": 7263,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 69511,
+    "events": 69522,
     "segments": 2420,
     "compressed_snapshot": true,
     "snapshot_events": 69447
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2916,
+  "evidence_reviews": 2919,
   "workspace": [
     {
       "node_id": "concept:dfd34a31322c29f8",
@@ -93,17 +93,17 @@
       "node_id": "concept:b8aab216fd820d8661dc",
       "label": "disappointments",
       "activation": 0.46,
-      "novelty": 0.7874015748031495,
+      "novelty": 0.7604562737642586,
       "conflict": 0,
-      "score": 0.7917984251968504
+      "score": 0.78452319391635
     },
     {
       "node_id": "concept:77a7b2862b8928810680",
       "label": "afflictions",
       "activation": 0.46,
-      "novelty": 0.7874015748031495,
+      "novelty": 0.7604562737642586,
       "conflict": 0,
-      "score": 0.7917984251968504
+      "score": 0.78452319391635
     }
   ],
   "skills": {
@@ -124,8 +124,8 @@
       "successes": 2256
     },
     "connect": {
-      "attempts": 1668,
-      "successes": 1664
+      "attempts": 1669,
+      "successes": 1665
     },
     "evolve": {
       "attempts": 97,
@@ -144,5 +144,5 @@
       "successes": 11
     }
   },
-  "active_stances": 60
+  "active_stances": 61
 }
