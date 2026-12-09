@@ -1,61 +1,61 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T22:34:30.020081+00:00",
-  "generation": 10879,
-  "focus": "The Principles of Psychology, Volume 1 (of 2)",
-  "last_action": "search",
+  "timestamp": "2026-12-09T22:39:20.402629+00:00",
+  "generation": 10880,
+  "focus": "Elisabeth Lukas",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
-  "last_provider": null,
-  "last_provider_generation": 10875,
+  "last_action_detail": "inconclusive",
+  "last_provider": "groq",
+  "last_provider_generation": 10880,
   "last_search_generation": 10879,
   "last_successful_search_generation": 10879,
-  "claim_reviews": 24,
+  "claim_reviews": 25,
   "informative_experiments": 22,
   "last_experiment_informative": false,
-  "performed_local_experiments": 649,
+  "performed_local_experiments": 650,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16729,
-    "synapses": 139579,
+    "nodes": 16733,
+    "synapses": 139591,
     "active": 120,
     "archived_synapses": 63677
   },
   "memory": {
     "episodes": 7142,
-    "claims": 9513,
+    "claims": 9519,
     "stances": 59,
     "interests": 180,
     "associative_comparisons": 5917,
-    "screened_interpretations": 77,
+    "screened_interpretations": 81,
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9513,
-    "with_evidence_refs": 8252,
+    "total": 9519,
+    "with_evidence_refs": 8258,
     "without_evidence_refs": 1261,
     "source_claims": 2050,
-    "hypotheses": 7331,
+    "hypotheses": 7333,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70436,
-    "segments": 2458,
+    "events": 70456,
+    "segments": 2459,
     "compressed_snapshot": true,
     "snapshot_events": 70436
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2954,
+  "evidence_reviews": 2960,
   "workspace": [
     {
-      "node_id": "concept:8153c4e65bb853c8",
-      "label": "identity",
+      "node_id": "concept:dfd34a31322c29f8",
+      "label": "concepts",
       "activation": 1.0,
-      "novelty": 0.04637143519591932,
+      "novelty": 0.1509433962264151,
       "conflict": 0,
-      "score": 0.8725202875028983
+      "score": 0.9007547169811321
     },
     {
       "node_id": "concept:4277d3259d4e4993",
@@ -66,6 +66,14 @@
       "score": 0.8713804004214964
     },
     {
+      "node_id": "concept:3676cba44f159ed1",
+      "label": "cognitive",
+      "activation": 1.0,
+      "novelty": 0.038834951456310676,
+      "conflict": 0,
+      "score": 0.870485436893204
+    },
+    {
       "node_id": "concept:e0f895872d65b2528fee",
       "label": "knowledge",
       "activation": 1.0,
@@ -74,36 +82,28 @@
       "score": 0.8704489164086688
     },
     {
-      "node_id": "concept:0e0b1daa1aba5ebe",
-      "label": "question",
+      "node_id": "concept:53e5e7c5a884893739c4",
+      "label": "experience",
       "activation": 1.0,
-      "novelty": 0.03554291807357384,
+      "novelty": 0.030599755201958383,
       "conflict": 0,
-      "score": 0.869596587879865
+      "score": 0.8682619339045288
     },
     {
       "node_id": "concept:64b218956223eb12d13e",
       "label": "principles",
       "activation": 1.0,
-      "novelty": 0.02676659528907923,
+      "novelty": 0.026702269692923903,
       "conflict": 0,
-      "score": 0.8672269807280515
+      "score": 0.8672096128170894
     },
     {
-      "node_id": "concept:f2d44b8ac655a7ad",
-      "label": "public",
+      "node_id": "concept:1c48f6310f1c849b4ac3",
+      "label": "mind",
       "activation": 1.0,
-      "novelty": 0.02446782481037436,
+      "novelty": 0.006499203847528679,
       "conflict": 0,
-      "score": 0.8666063126988011
-    },
-    {
-      "node_id": "concept:6907de2e8144a57274c7",
-      "label": "treatise",
-      "activation": 1.0,
-      "novelty": 0.023118714599468272,
-      "conflict": 0,
-      "score": 0.8662420529418564
+      "score": 0.8617547850388327
     }
   ],
   "skills": {
@@ -132,8 +132,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 651,
-      "successes": 649
+      "attempts": 652,
+      "successes": 650
     },
     "question": {
       "attempts": 476,
