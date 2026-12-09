@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T11:34:03.379110+00:00",
-  "generation": 10808,
+  "timestamp": "2026-12-09T11:37:49.609118+00:00",
+  "generation": 10809,
   "focus": "Psychology: Briefer Course",
-  "last_action": "read",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
-  "last_provider": "gemini",
+  "last_action_detail": "nrem consolidation",
+  "last_provider": null,
   "last_provider_generation": 10808,
   "last_search_generation": 10787,
   "last_successful_search_generation": 10787,
@@ -20,7 +20,7 @@
     "nodes": 16686,
     "synapses": 139251,
     "active": 120,
-    "archived_synapses": 63657
+    "archived_synapses": 63643
   },
   "memory": {
     "episodes": 7117,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 69885,
+    "events": 69890,
     "segments": 2437,
     "compressed_snapshot": true,
     "snapshot_events": 69776
@@ -58,52 +58,52 @@
       "score": 0.86975257359581
     },
     {
-      "node_id": "concept:ec047e55b2de9703904b",
-      "label": "benefaction",
+      "node_id": "concept:f13dd8487b39fbccdd5b",
+      "label": "descended",
       "activation": 0.46,
-      "novelty": 0.6896551724137931,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.7654068965517242
+      "score": 0.8269064220183486
     },
     {
-      "node_id": "concept:94f27031fad001fcc75f",
-      "label": "acted",
+      "node_id": "concept:e47125968b3b71049fbc",
+      "label": "parent",
       "activation": 0.46,
-      "novelty": 0.6134969325153374,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.7448441717791412
+      "score": 0.8269064220183486
     },
     {
-      "node_id": "concept:6d132a4feb66bf25ade1",
-      "label": "entertaining",
+      "node_id": "concept:9470e8c1ecfde9452cb9",
+      "label": "morphological",
       "activation": 0.46,
-      "novelty": 0.5970149253731344,
+      "novelty": 0.8163265306122448,
       "conflict": 0,
-      "score": 0.7403940298507463
+      "score": 0.7996081632653061
     },
     {
-      "node_id": "concept:df82d7244147796b6a64",
-      "label": "sentiment",
-      "activation": 0.46,
-      "novelty": 0.5813953488372093,
-      "conflict": 0,
-      "score": 0.7361767441860465
-    },
-    {
-      "node_id": "concept:1d0fea39ec33ff7543f3",
-      "label": "party",
-      "activation": 0.46,
-      "novelty": 0.5263157894736842,
-      "conflict": 0,
-      "score": 0.7213052631578948
-    },
-    {
-      "node_id": "concept:4b529ac375b4217be17f",
-      "label": "friendship",
+      "node_id": "concept:8d8460221bf4eb295f96",
+      "label": "types",
       "activation": 0.46,
       "novelty": 0.49140049140049136,
       "conflict": 0,
       "score": 0.7118781326781327
+    },
+    {
+      "node_id": "concept:480e4f1d08e9079c05c0",
+      "label": "efficient",
+      "activation": 0.46,
+      "novelty": 0.39525691699604737,
+      "conflict": 0,
+      "score": 0.6859193675889328
+    },
+    {
+      "node_id": "concept:38a9c1e721584da284b9",
+      "label": "line",
+      "activation": 0.46,
+      "novelty": 0.3407155025553663,
+      "conflict": 0,
+      "score": 0.6711931856899489
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1513
     },
     "consolidate": {
-      "attempts": 2270,
-      "successes": 2270
+      "attempts": 2271,
+      "successes": 2271
     },
     "connect": {
       "attempts": 1679,
