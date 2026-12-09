@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T08:41:11.643211+00:00",
-  "generation": 10788,
+  "timestamp": "2026-12-09T08:45:45.052926+00:00",
+  "generation": 10789,
   "focus": "Psychology: Briefer Course",
-  "last_action": "read",
+  "last_action": "explore",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
+  "last_action_detail": "Recombined existing memories",
   "last_provider": null,
   "last_provider_generation": 10784,
   "last_search_generation": 10787,
@@ -17,10 +17,10 @@
   "performed_local_experiments": 637,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16672,
+    "nodes": 16675,
     "synapses": 139082,
     "active": 120,
-    "archived_synapses": 63598
+    "archived_synapses": 63622
   },
   "memory": {
     "episodes": 7111,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 69764,
+    "events": 69768,
     "segments": 2431,
     "compressed_snapshot": true,
     "snapshot_events": 69610
@@ -49,22 +49,6 @@
   "migration": "v3_snapshot_and_deltas",
   "evidence_reviews": 2925,
   "workspace": [
-    {
-      "node_id": "concept:dd7cf0a1d49819b9",
-      "label": "uncertain",
-      "activation": 1.0,
-      "novelty": 0.046959380136182206,
-      "conflict": 0,
-      "score": 0.8726790326367693
-    },
-    {
-      "node_id": "concept:e0f895872d65b2528fee",
-      "label": "knowledge",
-      "activation": 1.0,
-      "novelty": 0.03876720294630743,
-      "conflict": 0,
-      "score": 0.870467144795503
-    },
     {
       "node_id": "concept:2331eb33ce2c3766148e",
       "label": "philosophy",
@@ -74,36 +58,52 @@
       "score": 0.8695507605235233
     },
     {
-      "node_id": "concept:31e73ca869764686",
-      "label": "nature",
-      "activation": 1.0,
-      "novelty": 0.008226728641355766,
+      "node_id": "concept:a9c221cfab3a9b92d016",
+      "label": "pioneers",
+      "activation": 0.46,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.8622212167331662
+      "score": 0.837573205741627
     },
     {
-      "node_id": "concept:2567a0f3a4071af8c105",
-      "label": "naturalist",
+      "node_id": "concept:52196a62f405150a678a",
+      "label": "founders",
       "activation": 0.46,
-      "novelty": 0.5141388174807199,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.7180174807197944
+      "score": 0.837573205741627
     },
     {
-      "node_id": "concept:bec4ffaa14c6316d298b",
-      "label": "descent",
+      "node_id": "concept:14930a90c71a8711f252",
+      "label": "exceptional",
       "activation": 0.46,
-      "novelty": 0.39525691699604737,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.6859193675889328
+      "score": 0.837573205741627
     },
     {
-      "node_id": "concept:1754dbdddb7f54dbe8a9",
-      "label": "applies",
+      "node_id": "concept:5a5e5870a1a3f74df2db",
+      "label": "hilosophers",
       "activation": 0.46,
-      "novelty": 0.3629764065335753,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.6772036297640653
+      "score": 0.8269064220183486
+    },
+    {
+      "node_id": "concept:40cc7fbd055ca2c6e940",
+      "label": "artists",
+      "activation": 0.46,
+      "novelty": 0.9174311926605504,
+      "conflict": 0,
+      "score": 0.8269064220183486
+    },
+    {
+      "node_id": "concept:4e30d2d08af3beb72716",
+      "label": "pragmatists",
+      "activation": 0.46,
+      "novelty": 0.9174311926605504,
+      "conflict": 0,
+      "score": 0.8269064220183486
     }
   ],
   "skills": {
@@ -116,8 +116,8 @@
       "successes": 1826
     },
     "explore": {
-      "attempts": 1528,
-      "successes": 1509
+      "attempts": 1529,
+      "successes": 1510
     },
     "consolidate": {
       "attempts": 2265,
