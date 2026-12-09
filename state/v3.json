@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T02:00:04.474254+00:00",
-  "generation": 10741,
-  "focus": "The Principles of Psychology, Volume 1 (of 2)",
-  "last_action": "search",
+  "timestamp": "2026-12-09T02:03:56.640164+00:00",
+  "generation": 10742,
+  "focus": "Sofia University (California)",
+  "last_action": "explore",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
+  "last_action_detail": "Recombined existing memories",
   "last_provider": null,
   "last_provider_generation": 10740,
   "last_search_generation": 10741,
@@ -17,10 +17,10 @@
   "performed_local_experiments": 630,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16629,
+    "nodes": 16633,
     "synapses": 138491,
     "active": 120,
-    "archived_synapses": 63663
+    "archived_synapses": 63687
   },
   "memory": {
     "episodes": 7093,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 69416,
+    "events": 69420,
     "segments": 2416,
     "compressed_snapshot": true,
     "snapshot_events": 69284
@@ -49,14 +49,6 @@
   "migration": "v3_snapshot_and_deltas",
   "evidence_reviews": 2909,
   "workspace": [
-    {
-      "node_id": "concept:ca52e7d1c18961a8c5b3",
-      "label": "united",
-      "activation": 1.0,
-      "novelty": 0.23094688221709006,
-      "conflict": 0,
-      "score": 0.9223556581986143
-    },
     {
       "node_id": "concept:dfd34a31322c29f8",
       "label": "concepts",
@@ -66,12 +58,12 @@
       "score": 0.901033434650456
     },
     {
-      "node_id": "concept:2331eb33ce2c3766148e",
-      "label": "philosophy",
+      "node_id": "concept:3676cba44f159ed1",
+      "label": "cognitive",
       "activation": 1.0,
-      "novelty": 0.035373187124159884,
+      "novelty": 0.038834951456310676,
       "conflict": 0,
-      "score": 0.8695507605235233
+      "score": 0.870485436893204
     },
     {
       "node_id": "concept:53e5e7c5a884893739c4",
@@ -85,25 +77,33 @@
       "node_id": "concept:64b218956223eb12d13e",
       "label": "principles",
       "activation": 1.0,
-      "novelty": 0.027192386131883073,
+      "novelty": 0.02712600027126,
       "conflict": 0,
-      "score": 0.8673419442556085
-    },
-    {
-      "node_id": "concept:31e73ca869764686",
-      "label": "nature",
-      "activation": 1.0,
-      "novelty": 0.008238928939237899,
-      "conflict": 0,
-      "score": 0.8622245108135942
+      "score": 0.8673240200732402
     },
     {
       "node_id": "concept:1c48f6310f1c849b4ac3",
       "label": "mind",
       "activation": 1.0,
-      "novelty": 0.00656447960087964,
+      "novelty": 0.006562541015881349,
       "conflict": 0,
-      "score": 0.8617724094922374
+      "score": 0.861771886074288
+    },
+    {
+      "node_id": "concept:4387134784cf3aa4245b",
+      "label": "roger",
+      "activation": 0.46,
+      "novelty": 0.9569377990430623,
+      "conflict": 0,
+      "score": 0.837573205741627
+    },
+    {
+      "node_id": "concept:fc6483bf47262029b873",
+      "label": "mills",
+      "activation": 0.46,
+      "novelty": 0.9569377990430623,
+      "conflict": 0,
+      "score": 0.837573205741627
     }
   ],
   "skills": {
@@ -116,8 +116,8 @@
       "successes": 1822
     },
     "explore": {
-      "attempts": 1520,
-      "successes": 1501
+      "attempts": 1521,
+      "successes": 1502
     },
     "consolidate": {
       "attempts": 2251,
