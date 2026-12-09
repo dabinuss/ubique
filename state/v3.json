@@ -1,30 +1,30 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T17:04:02.802749+00:00",
-  "generation": 10845,
-  "focus": "The Principles of Psychology, Volume 1 (of 2)",
-  "last_action": "consolidate",
+  "timestamp": "2026-12-09T17:20:48.439439+00:00",
+  "generation": 10846,
+  "focus": "The Nicomachean Ethics of Aristotle",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "nrem consolidation",
-  "last_provider": null,
-  "last_provider_generation": 10841,
+  "last_action_detail": "inconclusive",
+  "last_provider": "groq",
+  "last_provider_generation": 10846,
   "last_search_generation": 10833,
   "last_successful_search_generation": 10833,
-  "claim_reviews": 22,
+  "claim_reviews": 23,
   "informative_experiments": 21,
-  "last_experiment_informative": true,
-  "performed_local_experiments": 645,
+  "last_experiment_informative": false,
+  "performed_local_experiments": 646,
   "belief_revisions": 0,
   "cortex": {
     "nodes": 16711,
     "synapses": 139419,
     "active": 120,
-    "archived_synapses": 63645
+    "archived_synapses": 63673
   },
   "memory": {
-    "episodes": 7129,
-    "claims": 9488,
+    "episodes": 7133,
+    "claims": 9489,
     "stances": 59,
     "interests": 179,
     "associative_comparisons": 5899,
@@ -32,22 +32,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9488,
+    "total": 9489,
     "with_evidence_refs": 8235,
-    "without_evidence_refs": 1253,
+    "without_evidence_refs": 1254,
     "source_claims": 2047,
-    "hypotheses": 7309,
+    "hypotheses": 7310,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70173,
+    "events": 70185,
     "segments": 2449,
     "compressed_snapshot": true,
     "snapshot_events": 70106
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2942,
+  "evidence_reviews": 2943,
   "workspace": [
     {
       "node_id": "concept:7308d385d05396e9",
@@ -69,9 +69,9 @@
       "node_id": "concept:e0f895872d65b2528fee",
       "label": "knowledge",
       "activation": 1.0,
-      "novelty": 0.03876720294630743,
+      "novelty": 0.03869969040247678,
       "conflict": 0,
-      "score": 0.870467144795503
+      "score": 0.8704489164086688
     },
     {
       "node_id": "concept:2331eb33ce2c3766148e",
@@ -93,17 +93,17 @@
       "node_id": "concept:32d10e605f134ef9b60a",
       "label": "discordant",
       "activation": 0.46,
-      "novelty": 0.9174311926605504,
+      "novelty": 0.8810572687224669,
       "conflict": 0,
-      "score": 0.8269064220183486
+      "score": 0.8170854625550661
     },
     {
       "node_id": "concept:2ab62cfe39e1ff0045c1",
       "label": "turning",
       "activation": 0.46,
-      "novelty": 0.8810572687224669,
+      "novelty": 0.8474576271186441,
       "conflict": 0,
-      "score": 0.8170854625550661
+      "score": 0.8080135593220339
     }
   ],
   "skills": {
@@ -132,8 +132,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 647,
-      "successes": 645
+      "attempts": 648,
+      "successes": 646
     },
     "question": {
       "attempts": 474,
