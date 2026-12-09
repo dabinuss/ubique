@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T14:00:46.772959+00:00",
-  "generation": 10824,
-  "focus": "The Republic of Plato",
-  "last_action": "experiment",
+  "timestamp": "2026-12-09T14:05:39.324866+00:00",
+  "generation": 10825,
+  "focus": "Psychology: Briefer Course",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "observed_comparison",
-  "last_provider": null,
-  "last_provider_generation": 10818,
+  "last_action_detail": "nrem consolidation",
+  "last_provider": "groq",
+  "last_provider_generation": 10825,
   "last_search_generation": 10810,
   "last_successful_search_generation": 10810,
   "claim_reviews": 21,
@@ -17,14 +17,14 @@
   "performed_local_experiments": 643,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16695,
-    "synapses": 139289,
+    "nodes": 16698,
+    "synapses": 139309,
     "active": 120,
-    "archived_synapses": 63741
+    "archived_synapses": 63643
   },
   "memory": {
     "episodes": 7124,
-    "claims": 9467,
+    "claims": 9472,
     "stances": 59,
     "interests": 179,
     "associative_comparisons": 5889,
@@ -32,22 +32,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9467,
-    "with_evidence_refs": 8221,
-    "without_evidence_refs": 1246,
+    "total": 9472,
+    "with_evidence_refs": 8223,
+    "without_evidence_refs": 1249,
     "source_claims": 2045,
-    "hypotheses": 7291,
+    "hypotheses": 7296,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70002,
+    "events": 70019,
     "segments": 2442,
     "compressed_snapshot": true,
     "snapshot_events": 69940
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2928,
+  "evidence_reviews": 2933,
   "workspace": [
     {
       "node_id": "concept:ca52e7d1c18961a8c5b3",
@@ -93,17 +93,17 @@
       "node_id": "concept:3a67900d36c35296c536",
       "label": "fervency",
       "activation": 0.46,
-      "novelty": 0.8810572687224669,
+      "novelty": 0.8474576271186441,
       "conflict": 0,
-      "score": 0.8170854625550661
+      "score": 0.8080135593220339
     },
     {
       "node_id": "concept:ead6ef03d61ee60c533d",
       "label": "ghost",
       "activation": 0.46,
-      "novelty": 0.8810572687224669,
+      "novelty": 0.8474576271186441,
       "conflict": 0,
-      "score": 0.8170854625550661
+      "score": 0.8080135593220339
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1516
     },
     "consolidate": {
-      "attempts": 2274,
-      "successes": 2274
+      "attempts": 2275,
+      "successes": 2275
     },
     "connect": {
       "attempts": 1681,
