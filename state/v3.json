@@ -1,20 +1,20 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T18:54:02.708825+00:00",
-  "generation": 10856,
-  "focus": "A Treatise of Human Nature",
-  "last_action": "search",
+  "timestamp": "2026-12-09T18:59:50.726016+00:00",
+  "generation": 10857,
+  "focus": "Analysis of the Phenomena of the Human Mind",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
+  "last_action_detail": "observed_comparison",
   "last_provider": null,
   "last_provider_generation": 10852,
   "last_search_generation": 10856,
   "last_successful_search_generation": 10856,
   "claim_reviews": 23,
-  "informative_experiments": 21,
-  "last_experiment_informative": false,
-  "performed_local_experiments": 646,
+  "informative_experiments": 22,
+  "last_experiment_informative": true,
+  "performed_local_experiments": 647,
   "belief_revisions": 0,
   "cortex": {
     "nodes": 16718,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70268,
+    "events": 70273,
     "segments": 2452,
     "compressed_snapshot": true,
     "snapshot_events": 70268
@@ -58,12 +58,20 @@
       "score": 0.8834171725932352
     },
     {
-      "node_id": "concept:ae835b22fe866b40",
-      "label": "circumstances",
+      "node_id": "concept:8153c4e65bb853c8",
+      "label": "identity",
       "activation": 1.0,
-      "novelty": 0.04433606739082244,
+      "novelty": 0.04637143519591932,
       "conflict": 0,
-      "score": 0.8719707381955222
+      "score": 0.8725202875028983
+    },
+    {
+      "node_id": "concept:2331eb33ce2c3766148e",
+      "label": "philosophy",
+      "activation": 1.0,
+      "novelty": 0.035093876118617306,
+      "conflict": 0,
+      "score": 0.8694753465520266
     },
     {
       "node_id": "concept:53e5e7c5a884893739c4",
@@ -74,36 +82,28 @@
       "score": 0.8682733261835454
     },
     {
+      "node_id": "concept:f2d44b8ac655a7ad",
+      "label": "public",
+      "activation": 1.0,
+      "novelty": 0.02446782481037436,
+      "conflict": 0,
+      "score": 0.8666063126988011
+    },
+    {
+      "node_id": "concept:6907de2e8144a57274c7",
+      "label": "treatise",
+      "activation": 1.0,
+      "novelty": 0.02319109461966605,
+      "conflict": 0,
+      "score": 0.8662615955473099
+    },
+    {
       "node_id": "concept:31e73ca869764686",
       "label": "nature",
       "activation": 1.0,
-      "novelty": 0.008157272208173588,
+      "novelty": 0.008151287903488751,
       "conflict": 0,
-      "score": 0.8622024634962069
-    },
-    {
-      "node_id": "concept:cde1c9386d2ad701bc7a",
-      "label": "jeweller",
-      "activation": 0.46,
-      "novelty": 0.8163265306122448,
-      "conflict": 0,
-      "score": 0.7996081632653061
-    },
-    {
-      "node_id": "concept:8d9001d32c6a703d9592",
-      "label": "shop",
-      "activation": 0.46,
-      "novelty": 0.8163265306122448,
-      "conflict": 0,
-      "score": 0.7996081632653061
-    },
-    {
-      "node_id": "concept:a52514252adf86066966",
-      "label": "shirt",
-      "activation": 0.46,
-      "novelty": 0.8163265306122448,
-      "conflict": 0,
-      "score": 0.7996081632653061
+      "score": 0.862200847733942
     }
   ],
   "skills": {
@@ -132,8 +132,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 648,
-      "successes": 646
+      "attempts": 649,
+      "successes": 647
     },
     "question": {
       "attempts": 475,
