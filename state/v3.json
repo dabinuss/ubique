@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T18:06:57.362986+00:00",
-  "generation": 10851,
-  "focus": "The World as Will and Idea (Vol. 1 of 3)",
-  "last_action": "read",
+  "timestamp": "2026-12-09T18:10:45.275624+00:00",
+  "generation": 10852,
+  "focus": "The Republic of Plato",
+  "last_action": "explore",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
-  "last_provider": null,
-  "last_provider_generation": 10846,
+  "last_action_detail": "Recombined existing memories",
+  "last_provider": "groq",
+  "last_provider_generation": 10852,
   "last_search_generation": 10833,
   "last_successful_search_generation": 10833,
   "claim_reviews": 23,
@@ -17,14 +17,14 @@
   "performed_local_experiments": 646,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16713,
-    "synapses": 139466,
+    "nodes": 16718,
+    "synapses": 139468,
     "active": 120,
-    "archived_synapses": 63650
+    "archived_synapses": 63664
   },
   "memory": {
     "episodes": 7134,
-    "claims": 9492,
+    "claims": 9494,
     "stances": 59,
     "interests": 179,
     "associative_comparisons": 5901,
@@ -32,30 +32,30 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9492,
+    "total": 9494,
     "with_evidence_refs": 8238,
-    "without_evidence_refs": 1254,
+    "without_evidence_refs": 1256,
     "source_claims": 2048,
-    "hypotheses": 7312,
+    "hypotheses": 7314,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70216,
+    "events": 70224,
     "segments": 2450,
     "compressed_snapshot": true,
     "snapshot_events": 70106
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2943,
+  "evidence_reviews": 2945,
   "workspace": [
     {
       "node_id": "concept:7308d385d05396e9",
       "label": "representations",
       "activation": 1.0,
-      "novelty": 0.08880994671403197,
+      "novelty": 0.0881057268722467,
       "conflict": 0,
-      "score": 0.8839786856127887
+      "score": 0.8837885462555066
     },
     {
       "node_id": "concept:ae835b22fe866b40",
@@ -66,20 +66,12 @@
       "score": 0.8719707381955222
     },
     {
-      "node_id": "concept:e0f895872d65b2528fee",
-      "label": "knowledge",
+      "node_id": "concept:53e5e7c5a884893739c4",
+      "label": "experience",
       "activation": 1.0,
-      "novelty": 0.03869969040247678,
+      "novelty": 0.03064194882794546,
       "conflict": 0,
-      "score": 0.8704489164086688
-    },
-    {
-      "node_id": "concept:2331eb33ce2c3766148e",
-      "label": "philosophy",
-      "activation": 1.0,
-      "novelty": 0.035093876118617306,
-      "conflict": 0,
-      "score": 0.8694753465520266
+      "score": 0.8682733261835454
     },
     {
       "node_id": "concept:31e73ca869764686",
@@ -90,20 +82,28 @@
       "score": 0.8622024634962069
     },
     {
-      "node_id": "concept:32d10e605f134ef9b60a",
-      "label": "discordant",
+      "node_id": "concept:cde1c9386d2ad701bc7a",
+      "label": "jeweller",
       "activation": 0.46,
-      "novelty": 0.7352941176470589,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.777729411764706
+      "score": 0.837573205741627
     },
     {
-      "node_id": "concept:2ab62cfe39e1ff0045c1",
-      "label": "turning",
+      "node_id": "concept:8d9001d32c6a703d9592",
+      "label": "shop",
       "activation": 0.46,
-      "novelty": 0.7117437722419929,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.7713708185053381
+      "score": 0.837573205741627
+    },
+    {
+      "node_id": "concept:a52514252adf86066966",
+      "label": "shirt",
+      "activation": 0.46,
+      "novelty": 0.9569377990430623,
+      "conflict": 0,
+      "score": 0.837573205741627
     }
   ],
   "skills": {
@@ -116,8 +116,8 @@
       "successes": 1832
     },
     "explore": {
-      "attempts": 1538,
-      "successes": 1519
+      "attempts": 1539,
+      "successes": 1520
     },
     "consolidate": {
       "attempts": 2283,
