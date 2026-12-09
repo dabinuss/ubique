@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T23:24:22.406673+00:00",
-  "generation": 10885,
-  "focus": "The Master of Destiny: A Biography of the Brain",
-  "last_action": "connect",
+  "timestamp": "2026-12-09T23:28:24.557631+00:00",
+  "generation": 10886,
+  "focus": "Analysis of the Phenomena of the Human Mind",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Formed tentative analogy",
-  "last_provider": null,
-  "last_provider_generation": 10880,
+  "last_action_detail": "nrem consolidation",
+  "last_provider": "groq",
+  "last_provider_generation": 10886,
   "last_search_generation": 10879,
   "last_successful_search_generation": 10879,
   "claim_reviews": 25,
@@ -17,37 +17,37 @@
   "performed_local_experiments": 650,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16733,
-    "synapses": 139591,
+    "nodes": 16737,
+    "synapses": 139603,
     "active": 120,
-    "archived_synapses": 63783
+    "archived_synapses": 63749
   },
   "memory": {
     "episodes": 7142,
-    "claims": 9520,
-    "stances": 59,
+    "claims": 9524,
+    "stances": 61,
     "interests": 180,
     "associative_comparisons": 5917,
-    "screened_interpretations": 81,
+    "screened_interpretations": 84,
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9520,
-    "with_evidence_refs": 8259,
-    "without_evidence_refs": 1261,
+    "total": 9524,
+    "with_evidence_refs": 8262,
+    "without_evidence_refs": 1262,
     "source_claims": 2050,
-    "hypotheses": 7334,
+    "hypotheses": 7337,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70481,
-    "segments": 2460,
+    "events": 70498,
+    "segments": 2461,
     "compressed_snapshot": true,
     "snapshot_events": 70436
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2960,
+  "evidence_reviews": 2966,
   "workspace": [
     {
       "node_id": "concept:dfd34a31322c29f8",
@@ -93,9 +93,9 @@
       "node_id": "concept:64b218956223eb12d13e",
       "label": "principles",
       "activation": 1.0,
-      "novelty": 0.026542800265428004,
+      "novelty": 0.026511134676564158,
       "conflict": 0,
-      "score": 0.8671665560716657
+      "score": 0.8671580063626723
     },
     {
       "node_id": "concept:1c48f6310f1c849b4ac3",
@@ -120,8 +120,8 @@
       "successes": 1526
     },
     "consolidate": {
-      "attempts": 2292,
-      "successes": 2292
+      "attempts": 2293,
+      "successes": 2293
     },
     "connect": {
       "attempts": 1695,
@@ -144,5 +144,5 @@
       "successes": 11
     }
   },
-  "active_stances": 62
+  "active_stances": 64
 }
