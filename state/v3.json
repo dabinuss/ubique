@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T22:12:57.555823+00:00",
-  "generation": 10877,
-  "focus": "The Republic of Plato",
-  "last_action": "read",
+  "timestamp": "2026-12-09T22:17:33.499124+00:00",
+  "generation": 10878,
+  "focus": "The Physical Basis of Mind",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
+  "last_action_detail": "nrem consolidation",
   "last_provider": null,
   "last_provider_generation": 10875,
   "last_search_generation": 10856,
@@ -17,10 +17,10 @@
   "performed_local_experiments": 649,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16727,
+    "nodes": 16729,
     "synapses": 139557,
     "active": 120,
-    "archived_synapses": 63757
+    "archived_synapses": 63703
   },
   "memory": {
     "episodes": 7139,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70404,
+    "events": 70409,
     "segments": 2458,
     "compressed_snapshot": true,
     "snapshot_events": 70268
@@ -58,6 +58,22 @@
       "score": 0.8725202875028983
     },
     {
+      "node_id": "concept:4277d3259d4e4993",
+      "label": "conclusion",
+      "activation": 1.0,
+      "novelty": 0.04214963119072709,
+      "conflict": 0,
+      "score": 0.8713804004214964
+    },
+    {
+      "node_id": "concept:e0f895872d65b2528fee",
+      "label": "knowledge",
+      "activation": 1.0,
+      "novelty": 0.03869969040247678,
+      "conflict": 0,
+      "score": 0.8704489164086688
+    },
+    {
       "node_id": "concept:0e0b1daa1aba5ebe",
       "label": "question",
       "activation": 1.0,
@@ -66,12 +82,12 @@
       "score": 0.869596587879865
     },
     {
-      "node_id": "concept:2331eb33ce2c3766148e",
-      "label": "philosophy",
+      "node_id": "concept:64b218956223eb12d13e",
+      "label": "principles",
       "activation": 1.0,
-      "novelty": 0.035093876118617306,
+      "novelty": 0.02676659528907923,
       "conflict": 0,
-      "score": 0.8694753465520266
+      "score": 0.8672269807280515
     },
     {
       "node_id": "concept:f2d44b8ac655a7ad",
@@ -88,22 +104,6 @@
       "novelty": 0.023142791020597082,
       "conflict": 0,
       "score": 0.8662485535755613
-    },
-    {
-      "node_id": "concept:31e73ca869764686",
-      "label": "nature",
-      "activation": 1.0,
-      "novelty": 0.008142327891544192,
-      "conflict": 0,
-      "score": 0.8621984285307169
-    },
-    {
-      "node_id": "concept:34570d4bdcd7e2bbaa48",
-      "label": "adversity",
-      "activation": 0.46,
-      "novelty": 0.6896551724137931,
-      "conflict": 0,
-      "score": 0.7654068965517242
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1525
     },
     "consolidate": {
-      "attempts": 2290,
-      "successes": 2290
+      "attempts": 2291,
+      "successes": 2291
     },
     "connect": {
       "attempts": 1693,
