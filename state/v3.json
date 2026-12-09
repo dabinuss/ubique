@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-09T06:21:58.238262+00:00",
-  "generation": 10773,
+  "timestamp": "2026-12-09T06:25:46.226855+00:00",
+  "generation": 10774,
   "focus": "The Nicomachean Ethics of Aristotle",
-  "last_action": "read",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
-  "last_provider": "gemini",
+  "last_action_detail": "nrem consolidation",
+  "last_provider": null,
   "last_provider_generation": 10773,
   "last_search_generation": 10764,
   "last_successful_search_generation": 10764,
@@ -17,10 +17,10 @@
   "performed_local_experiments": 635,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16661,
-    "synapses": 138970,
+    "nodes": 16663,
+    "synapses": 138982,
     "active": 120,
-    "archived_synapses": 63580
+    "archived_synapses": 63566
   },
   "memory": {
     "episodes": 7105,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 69652,
+    "events": 69657,
     "segments": 2426,
     "compressed_snapshot": true,
     "snapshot_events": 69610
@@ -50,12 +50,20 @@
   "evidence_reviews": 2923,
   "workspace": [
     {
-      "node_id": "concept:ae835b22fe866b40",
-      "label": "circumstances",
+      "node_id": "concept:dd7cf0a1d49819b9",
+      "label": "uncertain",
       "activation": 1.0,
-      "novelty": 0.04433606739082244,
+      "novelty": 0.046959380136182206,
       "conflict": 0,
-      "score": 0.8719707381955222
+      "score": 0.8726790326367693
+    },
+    {
+      "node_id": "concept:e0f895872d65b2528fee",
+      "label": "knowledge",
+      "activation": 1.0,
+      "novelty": 0.03876720294630743,
+      "conflict": 0,
+      "score": 0.870467144795503
     },
     {
       "node_id": "concept:0fc468dc240a979e",
@@ -82,28 +90,20 @@
       "score": 0.8622212167331662
     },
     {
-      "node_id": "concept:fdebb94ec13f0ed156e2",
-      "label": "dikaiosúnē",
+      "node_id": "concept:db669af634b75c7f2984",
+      "label": "compose",
       "activation": 0.46,
-      "novelty": 0.7117437722419929,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.7713708185053381
+      "score": 0.837573205741627
     },
     {
-      "node_id": "concept:abe0ba24dae6eb854ba2",
-      "label": "dialogue",
+      "node_id": "concept:9344322ea66be08928ec",
+      "label": "tragedies",
       "activation": 0.46,
-      "novelty": 0.6896551724137931,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.7654068965517242
-    },
-    {
-      "node_id": "concept:e6074ab7de01c38dc724",
-      "label": "πολιτεία",
-      "activation": 0.46,
-      "novelty": 0.6896551724137931,
-      "conflict": 0,
-      "score": 0.7654068965517242
+      "score": 0.837573205741627
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1507
     },
     "consolidate": {
-      "attempts": 2260,
-      "successes": 2260
+      "attempts": 2261,
+      "successes": 2261
     },
     "connect": {
       "attempts": 1672,
