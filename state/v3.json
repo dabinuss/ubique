@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-10T07:57:51.823813+00:00",
-  "generation": 10941,
-  "focus": "A Treatise of Human Nature",
-  "last_action": "read",
+  "timestamp": "2026-12-10T08:02:42.272401+00:00",
+  "generation": 10942,
+  "focus": "The Principles of Psychology, Volume 1 (of 2)",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
+  "last_action_detail": "nrem consolidation",
   "last_provider": null,
   "last_provider_generation": 10937,
   "last_search_generation": 10925,
@@ -20,7 +20,7 @@
     "nodes": 16755,
     "synapses": 140010,
     "active": 120,
-    "archived_synapses": 64268
+    "archived_synapses": 64252
   },
   "memory": {
     "episodes": 7166,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70892,
+    "events": 70897,
     "segments": 2478,
     "compressed_snapshot": true,
     "snapshot_events": 70787
@@ -82,14 +82,6 @@
       "score": 0.8662161851041787
     },
     {
-      "node_id": "concept:8974969f9f1dd713",
-      "label": "without",
-      "activation": 1.0,
-      "novelty": 0.011518746760352474,
-      "conflict": 0,
-      "score": 0.8631100616252951
-    },
-    {
       "node_id": "concept:31e73ca869764686",
       "label": "nature",
       "activation": 1.0,
@@ -98,12 +90,20 @@
       "score": 0.8621912027268301
     },
     {
-      "node_id": "concept:beef0ddba1e656eb6bee",
-      "label": "essays",
+      "node_id": "concept:2986d651e90ed3b4183d",
+      "label": "sociological",
       "activation": 0.46,
-      "novelty": 0.3629764065335753,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.6772036297640653
+      "score": 0.8269064220183486
+    },
+    {
+      "node_id": "concept:d3e43f83d066d0cc621c",
+      "label": "instrument",
+      "activation": 0.46,
+      "novelty": 0.7352941176470589,
+      "conflict": 0,
+      "score": 0.777729411764706
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1536
     },
     "consolidate": {
-      "attempts": 2308,
-      "successes": 2308
+      "attempts": 2309,
+      "successes": 2309
     },
     "connect": {
       "attempts": 1707,
