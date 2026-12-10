@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-10T21:38:36.969218+00:00",
-  "generation": 10994,
-  "focus": "Human Nature and Conduct",
-  "last_action": "search",
+  "timestamp": "2026-12-10T21:43:04.402843+00:00",
+  "generation": 10995,
+  "focus": "The Master of Destiny: A Biography of the Brain",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
-  "last_provider": "gemini",
+  "last_action_detail": "nrem consolidation",
+  "last_provider": null,
   "last_provider_generation": 10994,
   "last_search_generation": 10994,
   "last_successful_search_generation": 10994,
@@ -18,9 +18,9 @@
   "belief_revisions": 0,
   "cortex": {
     "nodes": 16781,
-    "synapses": 140442,
+    "synapses": 140454,
     "active": 120,
-    "archived_synapses": 64094
+    "archived_synapses": 64074
   },
   "memory": {
     "episodes": 7190,
@@ -41,8 +41,8 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 71266,
-    "segments": 2493,
+    "events": 71273,
+    "segments": 2494,
     "compressed_snapshot": true,
     "snapshot_events": 71116
   },
@@ -50,12 +50,28 @@
   "evidence_reviews": 2993,
   "workspace": [
     {
-      "node_id": "concept:65ee89092efbf78ab19a",
-      "label": "optimistic",
+      "node_id": "concept:dfd34a31322c29f8",
+      "label": "concepts",
       "activation": 1.0,
-      "novelty": 0.04496402877697842,
+      "novelty": 0.1509433962264151,
       "conflict": 0,
-      "score": 0.8721402877697841
+      "score": 0.9007547169811321
+    },
+    {
+      "node_id": "concept:f59729641e18423b",
+      "label": "characteristics",
+      "activation": 1.0,
+      "novelty": 0.08845643520566121,
+      "conflict": 0,
+      "score": 0.8838832375055286
+    },
+    {
+      "node_id": "concept:411f62e7fd037280",
+      "label": "actually",
+      "activation": 1.0,
+      "novelty": 0.042471862391165856,
+      "conflict": 0,
+      "score": 0.8714674028456149
     },
     {
       "node_id": "concept:ff6d7c8948492bd2",
@@ -74,36 +90,20 @@
       "score": 0.8690741051924047
     },
     {
-      "node_id": "concept:53e5e7c5a884893739c4",
-      "label": "experience",
+      "node_id": "concept:6907de2e8144a57274c7",
+      "label": "treatise",
       "activation": 1.0,
-      "novelty": 0.030432136335970784,
+      "novelty": 0.022904260192395786,
       "conflict": 0,
-      "score": 0.8682166768107122
+      "score": 0.866184150251947
     },
     {
       "node_id": "concept:31e73ca869764686",
       "label": "nature",
       "activation": 1.0,
-      "novelty": 0.008056719303899453,
+      "novelty": 0.008050881571532083,
       "conflict": 0,
-      "score": 0.862175314212053
-    },
-    {
-      "node_id": "concept:1c48f6310f1c849b4ac3",
-      "label": "mind",
-      "activation": 1.0,
-      "novelty": 0.006411078343377357,
-      "conflict": 0,
-      "score": 0.861730991152712
-    },
-    {
-      "node_id": "concept:6e16db102267e6e7de7f",
-      "label": "delay",
-      "activation": 0.46,
-      "novelty": 0.49140049140049136,
-      "conflict": 0,
-      "score": 0.7118781326781327
+      "score": 0.8621737380243137
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1546
     },
     "consolidate": {
-      "attempts": 2323,
-      "successes": 2323
+      "attempts": 2324,
+      "successes": 2324
     },
     "connect": {
       "attempts": 1718,
