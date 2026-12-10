@@ -1,20 +1,20 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-10T11:38:11.374522+00:00",
-  "generation": 10964,
-  "focus": "Analysis of the Phenomena of the Human Mind",
-  "last_action": "read",
+  "timestamp": "2026-12-10T11:43:19.266967+00:00",
+  "generation": 10965,
+  "focus": "The World as Will and Idea (Vol. 1 of 3)",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
-  "last_provider": null,
-  "last_provider_generation": 10960,
+  "last_action_detail": "inconclusive",
+  "last_provider": "gemini",
+  "last_provider_generation": 10965,
   "last_search_generation": 10948,
   "last_successful_search_generation": 10948,
-  "claim_reviews": 29,
+  "claim_reviews": 30,
   "informative_experiments": 29,
-  "last_experiment_informative": true,
-  "performed_local_experiments": 661,
+  "last_experiment_informative": false,
+  "performed_local_experiments": 662,
   "belief_revisions": 0,
   "cortex": {
     "nodes": 16772,
@@ -23,8 +23,8 @@
     "archived_synapses": 64211
   },
   "memory": {
-    "episodes": 7176,
-    "claims": 9574,
+    "episodes": 7177,
+    "claims": 9575,
     "stances": 62,
     "interests": 182,
     "associative_comparisons": 5943,
@@ -32,22 +32,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9574,
-    "with_evidence_refs": 8302,
+    "total": 9575,
+    "with_evidence_refs": 8303,
     "without_evidence_refs": 1272,
     "source_claims": 2057,
-    "hypotheses": 7380,
+    "hypotheses": 7381,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 71051,
+    "events": 71062,
     "segments": 2485,
     "compressed_snapshot": true,
     "snapshot_events": 70956
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2989,
+  "evidence_reviews": 2990,
   "workspace": [
     {
       "node_id": "concept:7308d385d05396e9",
@@ -69,9 +69,25 @@
       "node_id": "concept:2331eb33ce2c3766148e",
       "label": "philosophy",
       "activation": 1.0,
-      "novelty": 0.03401939105290015,
+      "novelty": 0.03391555027980329,
       "conflict": 0,
-      "score": 0.8691852355842831
+      "score": 0.8691571985755469
+    },
+    {
+      "node_id": "concept:53e5e7c5a884893739c4",
+      "label": "experience",
+      "activation": 1.0,
+      "novelty": 0.030473868657626087,
+      "conflict": 0,
+      "score": 0.8682279445375591
+    },
+    {
+      "node_id": "concept:31e73ca869764686",
+      "label": "nature",
+      "activation": 1.0,
+      "novelty": 0.008097821685966476,
+      "conflict": 0,
+      "score": 0.8621864118552109
     },
     {
       "node_id": "concept:1c48f6310f1c849b4ac3",
@@ -82,28 +98,12 @@
       "score": 0.8617349955018636
     },
     {
-      "node_id": "concept:c07bef61c77527f5b6a2",
-      "label": "intentions",
+      "node_id": "concept:cfa9ac1e084975b5d646",
+      "label": "headache",
       "activation": 0.46,
-      "novelty": 0.5813953488372093,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.7361767441860465
-    },
-    {
-      "node_id": "concept:acd61bc2ca50fc2ae5be",
-      "label": "abbreviated",
-      "activation": 0.46,
-      "novelty": 0.56657223796034,
-      "conflict": 0,
-      "score": 0.7321745042492918
-    },
-    {
-      "node_id": "concept:852935213347a92596dc",
-      "label": "ascribing",
-      "activation": 0.46,
-      "novelty": 0.56657223796034,
-      "conflict": 0,
-      "score": 0.7321745042492918
+      "score": 0.8269064220183486
     }
   ],
   "skills": {
@@ -132,8 +132,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 663,
-      "successes": 661
+      "attempts": 664,
+      "successes": 662
     },
     "question": {
       "attempts": 483,
