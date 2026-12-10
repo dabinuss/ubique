@@ -1,53 +1,53 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-10T06:02:34.504698+00:00",
-  "generation": 10930,
-  "focus": "The World as Will and Idea, Volume 1",
-  "last_action": "consolidate",
+  "timestamp": "2026-12-10T06:18:46.175508+00:00",
+  "generation": 10931,
+  "focus": "The Physical Basis of Mind",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "nrem consolidation",
-  "last_provider": null,
-  "last_provider_generation": 10926,
+  "last_action_detail": "inconclusive",
+  "last_provider": "gemini",
+  "last_provider_generation": 10931,
   "last_search_generation": 10925,
   "last_successful_search_generation": 10925,
-  "claim_reviews": 27,
+  "claim_reviews": 28,
   "informative_experiments": 26,
-  "last_experiment_informative": true,
-  "performed_local_experiments": 656,
+  "last_experiment_informative": false,
+  "performed_local_experiments": 657,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16752,
+    "nodes": 16753,
     "synapses": 139895,
     "active": 120,
-    "archived_synapses": 64081
+    "archived_synapses": 64167
   },
   "memory": {
-    "episodes": 7162,
-    "claims": 9549,
-    "stances": 61,
+    "episodes": 7163,
+    "claims": 9550,
+    "stances": 62,
     "interests": 180,
     "associative_comparisons": 5933,
-    "screened_interpretations": 84,
+    "screened_interpretations": 85,
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9549,
+    "total": 9550,
     "with_evidence_refs": 8280,
-    "without_evidence_refs": 1269,
+    "without_evidence_refs": 1270,
     "source_claims": 2052,
-    "hypotheses": 7360,
+    "hypotheses": 7361,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70816,
-    "segments": 2474,
+    "events": 70827,
+    "segments": 2475,
     "compressed_snapshot": true,
     "snapshot_events": 70787
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2980,
+  "evidence_reviews": 2982,
   "workspace": [
     {
       "node_id": "concept:8153c4e65bb853c8",
@@ -85,9 +85,9 @@
       "node_id": "concept:8974969f9f1dd713",
       "label": "without",
       "activation": 1.0,
-      "novelty": 0.011536686663590218,
+      "novelty": 0.011530700490054772,
       "conflict": 0,
-      "score": 0.8631149053991694
+      "score": 0.8631132891323148
     },
     {
       "node_id": "concept:31e73ca869764686",
@@ -101,9 +101,9 @@
       "node_id": "concept:beef0ddba1e656eb6bee",
       "label": "essays",
       "activation": 0.46,
-      "novelty": 0.4424778761061947,
+      "novelty": 0.4338394793926248,
       "conflict": 0,
-      "score": 0.6986690265486726
+      "score": 0.6963366594360088
     }
   ],
   "skills": {
@@ -132,8 +132,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 658,
-      "successes": 656
+      "attempts": 659,
+      "successes": 657
     },
     "question": {
       "attempts": 480,
@@ -144,5 +144,5 @@
       "successes": 11
     }
   },
-  "active_stances": 64
+  "active_stances": 65
 }
