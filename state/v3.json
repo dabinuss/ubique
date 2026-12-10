@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-10T02:03:30.091294+00:00",
-  "generation": 10902,
-  "focus": "Human Nature and Conduct",
-  "last_action": "search",
+  "timestamp": "2026-12-10T02:08:16.268778+00:00",
+  "generation": 10903,
+  "focus": "The Physical Basis of Mind",
+  "last_action": "connect",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
-  "last_provider": null,
-  "last_provider_generation": 10897,
+  "last_action_detail": "Formed tentative analogy",
+  "last_provider": "gemini",
+  "last_provider_generation": 10903,
   "last_search_generation": 10902,
   "last_successful_search_generation": 10902,
   "claim_reviews": 26,
@@ -17,14 +17,14 @@
   "performed_local_experiments": 653,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16740,
-    "synapses": 139655,
+    "nodes": 16742,
+    "synapses": 139657,
     "active": 120,
     "archived_synapses": 63617
   },
   "memory": {
-    "episodes": 7149,
-    "claims": 9534,
+    "episodes": 7151,
+    "claims": 9537,
     "stances": 61,
     "interests": 180,
     "associative_comparisons": 5925,
@@ -32,22 +32,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9534,
-    "with_evidence_refs": 8270,
-    "without_evidence_refs": 1264,
+    "total": 9537,
+    "with_evidence_refs": 8271,
+    "without_evidence_refs": 1266,
     "source_claims": 2051,
-    "hypotheses": 7346,
+    "hypotheses": 7349,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70619,
+    "events": 70631,
     "segments": 2466,
     "compressed_snapshot": true,
     "snapshot_events": 70619
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 2970,
+  "evidence_reviews": 2973,
   "workspace": [
     {
       "node_id": "concept:dfd34a31322c29f8",
@@ -58,28 +58,36 @@
       "score": 0.9007547169811321
     },
     {
-      "node_id": "concept:3676cba44f159ed1",
-      "label": "cognitive",
+      "node_id": "concept:f59729641e18423b",
+      "label": "characteristics",
       "activation": 1.0,
-      "novelty": 0.038834951456310676,
+      "novelty": 0.08916629514043692,
       "conflict": 0,
-      "score": 0.870485436893204
+      "score": 0.884074899687918
     },
     {
-      "node_id": "concept:53e5e7c5a884893739c4",
-      "label": "experience",
+      "node_id": "concept:411f62e7fd037280",
+      "label": "actually",
       "activation": 1.0,
-      "novelty": 0.030599755201958383,
+      "novelty": 0.042471862391165856,
       "conflict": 0,
-      "score": 0.8682619339045288
+      "score": 0.8714674028456149
     },
     {
-      "node_id": "concept:64b218956223eb12d13e",
-      "label": "principles",
+      "node_id": "concept:2331eb33ce2c3766148e",
+      "label": "philosophy",
       "activation": 1.0,
-      "novelty": 0.026416589618280282,
+      "novelty": 0.0350385423966363,
       "conflict": 0,
-      "score": 0.8671324791969357
+      "score": 0.8694604064470919
+    },
+    {
+      "node_id": "concept:6907de2e8144a57274c7",
+      "label": "treatise",
+      "activation": 1.0,
+      "novelty": 0.023070711731456917,
+      "conflict": 0,
+      "score": 0.8662290921674933
     },
     {
       "node_id": "concept:5a2a957b269e8f0f",
@@ -90,20 +98,12 @@
       "score": 0.8656220718375847
     },
     {
-      "node_id": "concept:1c48f6310f1c849b4ac3",
-      "label": "mind",
+      "node_id": "concept:31e73ca869764686",
+      "label": "nature",
       "activation": 1.0,
-      "novelty": 0.0064859255415747824,
+      "novelty": 0.008127438231469442,
       "conflict": 0,
-      "score": 0.8617511998962253
-    },
-    {
-      "node_id": "concept:1acf5fe3798aa361191e",
-      "label": "monotheism",
-      "activation": 0.46,
-      "novelty": 0.6134969325153374,
-      "conflict": 0,
-      "score": 0.7448441717791412
+      "score": 0.8621944083224968
     }
   ],
   "skills": {
@@ -124,8 +124,8 @@
       "successes": 2297
     },
     "connect": {
-      "attempts": 1698,
-      "successes": 1693
+      "attempts": 1699,
+      "successes": 1694
     },
     "evolve": {
       "attempts": 98,
