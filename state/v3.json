@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-10T19:18:20.472640+00:00",
-  "generation": 10980,
-  "focus": "Psychology: Briefer Course",
-  "last_action": "consolidate",
-  "last_action_success": true,
-  "last_action_detail": "nrem consolidation",
+  "timestamp": "2026-12-10T19:35:28.355036+00:00",
+  "generation": 10981,
+  "focus": "The Principles of Psychology, Volume 1 (of 2)",
+  "last_action": "evolve",
+  "last_action_success": false,
+  "last_action_detail": "{\"accepted\": false, \"title\": \"Rejected evolution\", \"summary\": \"\", \"branch\": null, \"pr_url\": null, \"commit_sha\": null, \"reason\": \"proposal rejected: content or 1..12 replacements required for src/ubique/v3/semantics.py\", \"baseline_score\": null, \"candidate_score\": null}",
   "last_provider": null,
   "last_provider_generation": 10977,
   "last_search_generation": 10971,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 71166,
+    "events": 71172,
     "segments": 2490,
     "compressed_snapshot": true,
     "snapshot_events": 71116
@@ -93,17 +93,17 @@
       "node_id": "concept:1c48f6310f1c849b4ac3",
       "label": "mind",
       "activation": 1.0,
-      "novelty": 0.006418485237483954,
+      "novelty": 0.006416631909910488,
       "conflict": 0,
-      "score": 0.8617329910141207
+      "score": 0.8617324906156758
     },
     {
       "node_id": "concept:6e16db102267e6e7de7f",
       "label": "delay",
       "activation": 0.46,
-      "novelty": 0.7117437722419929,
+      "novelty": 0.6896551724137931,
       "conflict": 0,
-      "score": 0.7713708185053381
+      "score": 0.7654068965517242
     }
   ],
   "skills": {
@@ -128,7 +128,7 @@
       "successes": 1710
     },
     "evolve": {
-      "attempts": 98,
+      "attempts": 99,
       "successes": 56
     },
     "experiment": {
