@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-10T09:07:18.117065+00:00",
-  "generation": 10948,
-  "focus": "The Analysis of Mind",
-  "last_action": "search",
+  "timestamp": "2026-12-10T09:11:53.871101+00:00",
+  "generation": 10949,
+  "focus": "Theory of mind",
+  "last_action": "explore",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
-  "last_provider": "gemini",
+  "last_action_detail": "Recombined existing memories",
+  "last_provider": null,
   "last_provider_generation": 10948,
   "last_search_generation": 10948,
   "last_successful_search_generation": 10948,
@@ -17,10 +17,10 @@
   "performed_local_experiments": 659,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16766,
+    "nodes": 16768,
     "synapses": 140123,
     "active": 120,
-    "archived_synapses": 64257
+    "archived_synapses": 64289
   },
   "memory": {
     "episodes": 7171,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 70956,
+    "events": 70960,
     "segments": 2480,
     "compressed_snapshot": true,
     "snapshot_events": 70956
@@ -50,60 +50,60 @@
   "evidence_reviews": 2987,
   "workspace": [
     {
-      "node_id": "concept:8153c4e65bb853c8",
-      "label": "identity",
+      "node_id": "concept:7308d385d05396e9",
+      "label": "representations",
       "activation": 1.0,
-      "novelty": 0.04637143519591932,
+      "novelty": 0.08605851979345956,
       "conflict": 0,
-      "score": 0.8725202875028983
+      "score": 0.8832358003442342
+    },
+    {
+      "node_id": "concept:3676cba44f159ed1",
+      "label": "cognitive",
+      "activation": 1.0,
+      "novelty": 0.038834951456310676,
+      "conflict": 0,
+      "score": 0.870485436893204
     },
     {
       "node_id": "concept:2331eb33ce2c3766148e",
       "label": "philosophy",
       "activation": 1.0,
-      "novelty": 0.0350385423966363,
+      "novelty": 0.0349283967865875,
       "conflict": 0,
-      "score": 0.8694604064470919
+      "score": 0.8694306671323786
     },
     {
-      "node_id": "concept:f2d44b8ac655a7ad",
-      "label": "public",
+      "node_id": "concept:1c48f6310f1c849b4ac3",
+      "label": "mind",
       "activation": 1.0,
-      "novelty": 0.02446782481037436,
+      "novelty": 0.0064539029978379426,
       "conflict": 0,
-      "score": 0.8666063126988011
+      "score": 0.8617425538094163
     },
     {
-      "node_id": "concept:6907de2e8144a57274c7",
-      "label": "treatise",
-      "activation": 1.0,
-      "novelty": 0.02302290779325429,
-      "conflict": 0,
-      "score": 0.8662161851041787
-    },
-    {
-      "node_id": "concept:31e73ca869764686",
-      "label": "nature",
-      "activation": 1.0,
-      "novelty": 0.008112602928649657,
-      "conflict": 0,
-      "score": 0.8621904027907354
-    },
-    {
-      "node_id": "concept:2986d651e90ed3b4183d",
-      "label": "sociological",
+      "node_id": "concept:c07bef61c77527f5b6a2",
+      "label": "intentions",
       "activation": 0.46,
-      "novelty": 0.7352941176470589,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.777729411764706
+      "score": 0.837573205741627
     },
     {
-      "node_id": "concept:d3e43f83d066d0cc621c",
-      "label": "instrument",
+      "node_id": "concept:acd61bc2ca50fc2ae5be",
+      "label": "abbreviated",
       "activation": 0.46,
-      "novelty": 0.6134969325153374,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.7448441717791412
+      "score": 0.8269064220183486
+    },
+    {
+      "node_id": "concept:852935213347a92596dc",
+      "label": "ascribing",
+      "activation": 0.46,
+      "novelty": 0.9174311926605504,
+      "conflict": 0,
+      "score": 0.8269064220183486
     }
   ],
   "skills": {
@@ -116,8 +116,8 @@
       "successes": 1837
     },
     "explore": {
-      "attempts": 1557,
-      "successes": 1537
+      "attempts": 1558,
+      "successes": 1538
     },
     "consolidate": {
       "attempts": 2310,
