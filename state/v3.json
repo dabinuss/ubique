@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-11T04:14:47.775569+00:00",
-  "generation": 11040,
+  "timestamp": "2026-12-11T04:20:04.242003+00:00",
+  "generation": 11041,
   "focus": "The Master of Destiny: A Biography of the Brain",
-  "last_action": "search",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
+  "last_action_detail": "nrem consolidation",
   "last_provider": null,
   "last_provider_generation": 11039,
   "last_search_generation": 11040,
@@ -18,9 +18,9 @@
   "belief_revisions": 0,
   "cortex": {
     "nodes": 16802,
-    "synapses": 140740,
+    "synapses": 140754,
     "active": 120,
-    "archived_synapses": 64284
+    "archived_synapses": 64242
   },
   "memory": {
     "episodes": 7209,
@@ -41,8 +41,8 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 71602,
-    "segments": 2507,
+    "events": 71607,
+    "segments": 2508,
     "compressed_snapshot": true,
     "snapshot_events": 71602
   },
@@ -50,28 +50,12 @@
   "evidence_reviews": 3005,
   "workspace": [
     {
-      "node_id": "concept:6d4cd66a62bfdfa5",
-      "label": "expanded",
+      "node_id": "concept:02f77488efc6c9cf",
+      "label": "destiny",
       "activation": 1.0,
-      "novelty": 0.6688963210702341,
+      "novelty": 0.023940627244433806,
       "conflict": 0,
-      "score": 1.0406020066889632
-    },
-    {
-      "node_id": "concept:e0f895872d65b2528fee",
-      "label": "knowledge",
-      "activation": 1.0,
-      "novelty": 0.038632412594166506,
-      "conflict": 0,
-      "score": 0.870430751400425
-    },
-    {
-      "node_id": "concept:6907de2e8144a57274c7",
-      "label": "treatise",
-      "activation": 1.0,
-      "novelty": 0.022904260192395786,
-      "conflict": 0,
-      "score": 0.866184150251947
+      "score": 0.8664639693559972
     },
     {
       "node_id": "concept:31e73ca869764686",
@@ -82,28 +66,44 @@
       "score": 0.8621698075300359
     },
     {
-      "node_id": "concept:13cb22f1b28e570f3631",
-      "label": "deriving",
+      "node_id": "concept:3d9da0471c648d3cc834",
+      "label": "punk",
       "activation": 0.46,
-      "novelty": 0.9569377990430623,
+      "novelty": 0.6309148264984227,
       "conflict": 0,
-      "score": 0.837573205741627
+      "score": 0.7495470031545741
     },
     {
-      "node_id": "concept:2e7205286107f1e7d4b5",
-      "label": "cleverly",
+      "node_id": "concept:e6266abcfb884145f9ba",
+      "label": "dictators",
       "activation": 0.46,
-      "novelty": 0.9569377990430623,
+      "novelty": 0.6309148264984227,
       "conflict": 0,
-      "score": 0.837573205741627
+      "score": 0.7495470031545741
     },
     {
-      "node_id": "concept:d493f8869139bac710b9",
-      "label": "swim",
+      "node_id": "concept:03ecab669ba200ba17f9",
+      "label": "metal",
       "activation": 0.46,
-      "novelty": 0.9174311926605504,
+      "novelty": 0.6309148264984227,
       "conflict": 0,
-      "score": 0.8269064220183486
+      "score": 0.7495470031545741
+    },
+    {
+      "node_id": "concept:fbd8dafe1f79f47371dd",
+      "label": "ross",
+      "activation": 0.46,
+      "novelty": 0.5970149253731344,
+      "conflict": 0,
+      "score": 0.7403940298507463
+    },
+    {
+      "node_id": "concept:a5e7c002443743c58367",
+      "label": "boss",
+      "activation": 0.46,
+      "novelty": 0.5970149253731344,
+      "conflict": 0,
+      "score": 0.7403940298507463
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1555
     },
     "consolidate": {
-      "attempts": 2335,
-      "successes": 2335
+      "attempts": 2336,
+      "successes": 2336
     },
     "connect": {
       "attempts": 1728,
