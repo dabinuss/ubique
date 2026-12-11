@@ -1,30 +1,30 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-11T03:02:56.235999+00:00",
-  "generation": 11032,
+  "timestamp": "2026-12-11T03:19:09.656534+00:00",
+  "generation": 11033,
   "focus": "A Treatise of Human Nature",
-  "last_action": "consolidate",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "nrem consolidation",
-  "last_provider": null,
-  "last_provider_generation": 11028,
+  "last_action_detail": "inconclusive",
+  "last_provider": "gemini",
+  "last_provider_generation": 11033,
   "last_search_generation": 11017,
   "last_successful_search_generation": 11017,
-  "claim_reviews": 33,
+  "claim_reviews": 34,
   "informative_experiments": 34,
   "last_experiment_informative": false,
-  "performed_local_experiments": 671,
+  "performed_local_experiments": 672,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16798,
-    "synapses": 140694,
+    "nodes": 16799,
+    "synapses": 140700,
     "active": 120,
     "archived_synapses": 64242
   },
   "memory": {
-    "episodes": 7203,
-    "claims": 9607,
+    "episodes": 7205,
+    "claims": 9608,
     "stances": 62,
     "interests": 185,
     "associative_comparisons": 5967,
@@ -32,22 +32,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9607,
-    "with_evidence_refs": 8331,
+    "total": 9608,
+    "with_evidence_refs": 8332,
     "without_evidence_refs": 1276,
     "source_claims": 2062,
-    "hypotheses": 7408,
+    "hypotheses": 7409,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 71527,
+    "events": 71537,
     "segments": 2505,
     "compressed_snapshot": true,
     "snapshot_events": 71440
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 3003,
+  "evidence_reviews": 3004,
   "workspace": [
     {
       "node_id": "concept:6d4cd66a62bfdfa5",
@@ -77,33 +77,33 @@
       "node_id": "concept:f506049c62c953b04fd0",
       "label": "grades",
       "activation": 0.46,
-      "novelty": 0.8163265306122448,
+      "novelty": 0.7874015748031495,
       "conflict": 0,
-      "score": 0.7996081632653061
+      "score": 0.7917984251968504
     },
     {
       "node_id": "concept:558fe6684b684ec7a815",
       "label": "objectivity",
       "activation": 0.46,
-      "novelty": 0.7352941176470589,
+      "novelty": 0.7117437722419929,
       "conflict": 0,
-      "score": 0.777729411764706
+      "score": 0.7713708185053381
     },
     {
       "node_id": "concept:b8ffa1b6b2006cac4f3f",
       "label": "constitutes",
       "activation": 0.46,
-      "novelty": 0.4338394793926248,
+      "novelty": 0.4255319148936171,
       "conflict": 0,
-      "score": 0.6963366594360088
+      "score": 0.6940936170212766
     },
     {
       "node_id": "concept:1047c26b4b331864627f",
       "label": "platonic",
       "activation": 0.46,
-      "novelty": 0.4255319148936171,
+      "novelty": 0.4175365344467641,
       "conflict": 0,
-      "score": 0.6940936170212766
+      "score": 0.6919348643006263
     }
   ],
   "skills": {
@@ -132,8 +132,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 673,
-      "successes": 671
+      "attempts": 674,
+      "successes": 672
     },
     "question": {
       "attempts": 487,
