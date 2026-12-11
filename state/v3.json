@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-11T11:11:42.203963+00:00",
-  "generation": 11079,
+  "timestamp": "2026-12-11T11:17:54.386780+00:00",
+  "generation": 11080,
   "focus": "A Treatise of Human Nature",
-  "last_action": "connect",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Formed tentative analogy",
-  "last_provider": null,
-  "last_provider_generation": 11074,
+  "last_action_detail": "nrem consolidation",
+  "last_provider": "gemini",
+  "last_provider_generation": 11080,
   "last_search_generation": 11063,
   "last_successful_search_generation": 11063,
   "claim_reviews": 36,
@@ -18,13 +18,13 @@
   "belief_revisions": 0,
   "cortex": {
     "nodes": 16821,
-    "synapses": 141041,
+    "synapses": 141045,
     "active": 120,
-    "archived_synapses": 64303
+    "archived_synapses": 64289
   },
   "memory": {
-    "episodes": 7226,
-    "claims": 9631,
+    "episodes": 7228,
+    "claims": 9634,
     "stances": 62,
     "interests": 187,
     "associative_comparisons": 5987,
@@ -32,22 +32,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9631,
-    "with_evidence_refs": 8355,
-    "without_evidence_refs": 1276,
+    "total": 9634,
+    "with_evidence_refs": 8356,
+    "without_evidence_refs": 1278,
     "source_claims": 2067,
-    "hypotheses": 7427,
+    "hypotheses": 7430,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 71862,
-    "segments": 2519,
+    "events": 71876,
+    "segments": 2520,
     "compressed_snapshot": true,
     "snapshot_events": 71764
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 3010,
+  "evidence_reviews": 3012,
   "workspace": [
     {
       "node_id": "concept:ae835b22fe866b40",
@@ -84,10 +84,10 @@
     {
       "node_id": "concept:0f50089ba6762040",
       "label": "master",
-      "activation": 0.9966016909035943,
+      "activation": 0.9962412995102609,
       "novelty": 0.02201915666629968,
       "conflict": 0,
-      "score": 0.8641780515697699
+      "score": 0.8639906480452366
     },
     {
       "node_id": "concept:8974969f9f1dd713",
@@ -120,8 +120,8 @@
       "successes": 1563
     },
     "consolidate": {
-      "attempts": 2346,
-      "successes": 2346
+      "attempts": 2347,
+      "successes": 2347
     },
     "connect": {
       "attempts": 1736,
