@@ -1,30 +1,30 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-11T05:37:41.310358+00:00",
-  "generation": 11049,
-  "focus": "Analysis of the Phenomena of the Human Mind",
-  "last_action": "read",
+  "timestamp": "2026-12-11T05:42:32.572615+00:00",
+  "generation": 11050,
+  "focus": "The World as Will and Idea (Vol. 2 of 3)",
+  "last_action": "experiment",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
-  "last_provider": null,
-  "last_provider_generation": 11045,
+  "last_action_detail": "inconclusive",
+  "last_provider": "gemini",
+  "last_provider_generation": 11050,
   "last_search_generation": 11040,
   "last_successful_search_generation": 11040,
-  "claim_reviews": 34,
+  "claim_reviews": 35,
   "informative_experiments": 35,
-  "last_experiment_informative": true,
-  "performed_local_experiments": 673,
+  "last_experiment_informative": false,
+  "performed_local_experiments": 674,
   "belief_revisions": 0,
   "cortex": {
     "nodes": 16803,
     "synapses": 140802,
     "active": 120,
-    "archived_synapses": 64284
+    "archived_synapses": 64312
   },
   "memory": {
-    "episodes": 7212,
-    "claims": 9617,
+    "episodes": 7214,
+    "claims": 9618,
     "stances": 62,
     "interests": 185,
     "associative_comparisons": 5977,
@@ -32,23 +32,39 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9617,
-    "with_evidence_refs": 8341,
+    "total": 9618,
+    "with_evidence_refs": 8342,
     "without_evidence_refs": 1276,
     "source_claims": 2064,
-    "hypotheses": 7416,
+    "hypotheses": 7417,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 71653,
+    "events": 71665,
     "segments": 2510,
     "compressed_snapshot": true,
     "snapshot_events": 71602
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 3005,
+  "evidence_reviews": 3006,
   "workspace": [
+    {
+      "node_id": "concept:e0f895872d65b2528fee",
+      "label": "knowledge",
+      "activation": 1.0,
+      "novelty": 0.038632412594166506,
+      "conflict": 0,
+      "score": 0.870430751400425
+    },
+    {
+      "node_id": "concept:2331eb33ce2c3766148e",
+      "label": "philosophy",
+      "activation": 1.0,
+      "novelty": 0.03355704697986577,
+      "conflict": 0,
+      "score": 0.8690604026845639
+    },
     {
       "node_id": "concept:02f77488efc6c9cf",
       "label": "destiny",
@@ -58,52 +74,36 @@
       "score": 0.8664570130336005
     },
     {
-      "node_id": "concept:31e73ca869764686",
-      "label": "nature",
-      "activation": 1.0,
-      "novelty": 0.008033419023136248,
+      "node_id": "concept:ccdee19f09543fb1d86b",
+      "label": "visions",
+      "activation": 0.46,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.8621690231362469
+      "score": 0.8269064220183486
     },
     {
-      "node_id": "concept:3d9da0471c648d3cc834",
-      "label": "punk",
+      "node_id": "concept:362a284952d3a7250e4b",
+      "label": "road",
       "activation": 0.46,
-      "novelty": 0.5141388174807199,
+      "novelty": 0.8474576271186441,
       "conflict": 0,
-      "score": 0.7180174807197944
+      "score": 0.8080135593220339
     },
     {
-      "node_id": "concept:e6266abcfb884145f9ba",
-      "label": "dictators",
+      "node_id": "concept:13602ce54433df2bee54",
+      "label": "shorter",
       "activation": 0.46,
-      "novelty": 0.5141388174807199,
+      "novelty": 0.8474576271186441,
       "conflict": 0,
-      "score": 0.7180174807197944
+      "score": 0.8080135593220339
     },
     {
-      "node_id": "concept:03ecab669ba200ba17f9",
-      "label": "metal",
+      "node_id": "concept:e0a6230e370d20dece7c",
+      "label": "took",
       "activation": 0.46,
-      "novelty": 0.5141388174807199,
+      "novelty": 0.6309148264984227,
       "conflict": 0,
-      "score": 0.7180174807197944
-    },
-    {
-      "node_id": "concept:fbd8dafe1f79f47371dd",
-      "label": "ross",
-      "activation": 0.46,
-      "novelty": 0.49140049140049136,
-      "conflict": 0,
-      "score": 0.7118781326781327
-    },
-    {
-      "node_id": "concept:a5e7c002443743c58367",
-      "label": "boss",
-      "activation": 0.46,
-      "novelty": 0.49140049140049136,
-      "conflict": 0,
-      "score": 0.7118781326781327
+      "score": 0.7495470031545741
     }
   ],
   "skills": {
@@ -132,8 +132,8 @@
       "successes": 56
     },
     "experiment": {
-      "attempts": 675,
-      "successes": 673
+      "attempts": 676,
+      "successes": 674
     },
     "question": {
       "attempts": 488,
