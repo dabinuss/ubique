@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-11T09:47:04.319955+00:00",
-  "generation": 11074,
-  "focus": "The Physical Basis of Mind",
+  "timestamp": "2026-12-11T10:04:16.757021+00:00",
+  "generation": 11075,
+  "focus": "The World as Will and Idea (Vol. 1 of 3)",
   "last_action": "consolidate",
   "last_action_success": true,
   "last_action_detail": "nrem consolidation",
-  "last_provider": "gemini",
+  "last_provider": null,
   "last_provider_generation": 11074,
   "last_search_generation": 11063,
   "last_successful_search_generation": 11063,
@@ -20,7 +20,7 @@
     "nodes": 16821,
     "synapses": 141041,
     "active": 120,
-    "archived_synapses": 64315
+    "archived_synapses": 64303
   },
   "memory": {
     "episodes": 7226,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 71836,
+    "events": 71843,
     "segments": 2518,
     "compressed_snapshot": true,
     "snapshot_events": 71764
@@ -74,14 +74,6 @@
       "score": 0.8688466579292269
     },
     {
-      "node_id": "concept:0f50089ba6762040",
-      "label": "master",
-      "activation": 1.0,
-      "novelty": 0.02201915666629968,
-      "conflict": 0,
-      "score": 0.865945172299901
-    },
-    {
       "node_id": "concept:5a2a957b269e8f0f",
       "label": "external",
       "activation": 1.0,
@@ -90,20 +82,28 @@
       "score": 0.865473342793432
     },
     {
+      "node_id": "concept:0f50089ba6762040",
+      "label": "master",
+      "activation": 0.9990279129693135,
+      "novelty": 0.02201915666629968,
+      "conflict": 0,
+      "score": 0.865439687043944
+    },
+    {
       "node_id": "concept:8974969f9f1dd713",
       "label": "without",
       "activation": 1.0,
-      "novelty": 0.011227755010385674,
+      "novelty": 0.011222085063404781,
       "conflict": 0,
-      "score": 0.8630314938528041
+      "score": 0.8630299629671194
     },
     {
       "node_id": "concept:31e73ca869764686",
       "label": "nature",
       "activation": 1.0,
-      "novelty": 0.008016032064128256,
+      "novelty": 0.008013141552145518,
       "conflict": 0,
-      "score": 0.8621643286573146
+      "score": 0.8621635482190793
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1562
     },
     "consolidate": {
-      "attempts": 2345,
-      "successes": 2345
+      "attempts": 2346,
+      "successes": 2346
     },
     "connect": {
       "attempts": 1735,
