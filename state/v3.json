@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-12T03:33:56.752666+00:00",
-  "generation": 11089,
-  "focus": "The Psychology of Money",
-  "last_action": "question",
+  "timestamp": "2026-12-12T03:52:15.237913+00:00",
+  "generation": 11090,
+  "focus": "The Analysis of Mind",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "How do the authors approach over, passions differently, given their emphases on baser, cloak and always, anything? Which assumptions differ?",
-  "last_provider": null,
-  "last_provider_generation": 11084,
+  "last_action_detail": "nrem consolidation",
+  "last_provider": "gemini",
+  "last_provider_generation": 11090,
   "last_search_generation": 11086,
   "last_successful_search_generation": 11086,
   "claim_reviews": 37,
@@ -20,11 +20,11 @@
     "nodes": 16829,
     "synapses": 141182,
     "active": 120,
-    "archived_synapses": 64408
+    "archived_synapses": 64384
   },
   "memory": {
     "episodes": 7231,
-    "claims": 9641,
+    "claims": 9642,
     "stances": 62,
     "interests": 190,
     "associative_comparisons": 5993,
@@ -32,38 +32,30 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9641,
-    "with_evidence_refs": 8362,
+    "total": 9642,
+    "with_evidence_refs": 8363,
     "without_evidence_refs": 1279,
     "source_claims": 2069,
-    "hypotheses": 7435,
+    "hypotheses": 7436,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 71946,
+    "events": 71955,
     "segments": 2523,
     "compressed_snapshot": true,
     "snapshot_events": 71931
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 3013,
+  "evidence_reviews": 3014,
   "workspace": [
     {
       "node_id": "concept:54476ce93ea4a148",
       "label": "distinguish",
       "activation": 1.0,
-      "novelty": 0.039525691699604744,
+      "novelty": 0.03945551390806865,
       "conflict": 0,
-      "score": 0.8706719367588933
-    },
-    {
-      "node_id": "concept:ff6d7c8948492bd2",
-      "label": "issue",
-      "activation": 0.9976153128254834,
-      "novelty": 0.04113533525298231,
-      "conflict": 0,
-      "score": 0.8698665031875565
+      "score": 0.8706529887551786
     },
     {
       "node_id": "concept:48d492d08e9d314c034c",
@@ -72,6 +64,14 @@
       "novelty": 0.03653635367190355,
       "conflict": 0,
       "score": 0.8698648154914139
+    },
+    {
+      "node_id": "concept:ff6d7c8948492bd2",
+      "label": "issue",
+      "activation": 0.9955289861531104,
+      "novelty": 0.04113533525298231,
+      "conflict": 0,
+      "score": 0.8687816133179227
     },
     {
       "node_id": "concept:53e5e7c5a884893739c4",
@@ -93,17 +93,17 @@
       "node_id": "concept:3183d37be5060278b0f0",
       "label": "decisions",
       "activation": 0.46,
-      "novelty": 0.8810572687224669,
+      "novelty": 0.8474576271186441,
       "conflict": 0,
-      "score": 0.8170854625550661
+      "score": 0.8080135593220339
     },
     {
       "node_id": "concept:d2a1ba788399c8d1c127",
       "label": "morgan",
       "activation": 0.46,
-      "novelty": 0.8474576271186441,
+      "novelty": 0.8163265306122448,
       "conflict": 0,
-      "score": 0.8080135593220339
+      "score": 0.7996081632653061
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1565
     },
     "consolidate": {
-      "attempts": 2349,
-      "successes": 2349
+      "attempts": 2350,
+      "successes": 2350
     },
     "connect": {
       "attempts": 1737,
