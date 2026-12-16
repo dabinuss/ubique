@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-16T15:23:04.471527+00:00",
-  "generation": 11130,
-  "focus": "James Mill",
-  "last_action": "explore",
+  "timestamp": "2026-12-16T15:27:45.849956+00:00",
+  "generation": 11131,
+  "focus": "Ross the Boss",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Recombined existing memories",
-  "last_provider": null,
-  "last_provider_generation": 11124,
+  "last_action_detail": "nrem consolidation",
+  "last_provider": "groq",
+  "last_provider_generation": 11131,
   "last_search_generation": 11109,
   "last_successful_search_generation": 11109,
   "claim_reviews": 39,
@@ -17,14 +17,14 @@
   "performed_local_experiments": 685,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16838,
-    "synapses": 141330,
+    "nodes": 16840,
+    "synapses": 141350,
     "active": 120,
-    "archived_synapses": 64528
+    "archived_synapses": 64492
   },
   "memory": {
-    "episodes": 7243,
-    "claims": 9662,
+    "episodes": 7245,
+    "claims": 9665,
     "stances": 62,
     "interests": 190,
     "associative_comparisons": 6007,
@@ -32,22 +32,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9662,
-    "with_evidence_refs": 8382,
-    "without_evidence_refs": 1280,
+    "total": 9665,
+    "with_evidence_refs": 8383,
+    "without_evidence_refs": 1282,
     "source_claims": 2073,
-    "hypotheses": 7452,
+    "hypotheses": 7455,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 72219,
+    "events": 72232,
     "segments": 2535,
     "compressed_snapshot": true,
     "snapshot_events": 72094
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 3018,
+  "evidence_reviews": 3021,
   "workspace": [
     {
       "node_id": "concept:ca52e7d1c18961a8c5b3",
@@ -101,9 +101,9 @@
       "node_id": "concept:c2da17188226b9c87bcd",
       "label": "fullest",
       "activation": 0.46,
-      "novelty": 0.8163265306122448,
+      "novelty": 0.7874015748031495,
       "conflict": 0,
-      "score": 0.7996081632653061
+      "score": 0.7917984251968504
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1572
     },
     "consolidate": {
-      "attempts": 2361,
-      "successes": 2361
+      "attempts": 2362,
+      "successes": 2362
     },
     "connect": {
       "attempts": 1746,
