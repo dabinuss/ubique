@@ -1,14 +1,14 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-17T09:04:25.462194+00:00",
-  "generation": 11146,
-  "focus": "The World as Will and Idea (Vol. 1 of 3)",
-  "last_action": "read",
+  "timestamp": "2026-12-17T09:38:42.646568+00:00",
+  "generation": 11147,
+  "focus": "Psychology of the Unconscious",
+  "last_action": "connect",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
-  "last_provider": null,
-  "last_provider_generation": 11141,
+  "last_action_detail": "Formed tentative analogy",
+  "last_provider": "gemini",
+  "last_provider_generation": 11147,
   "last_search_generation": 11132,
   "last_successful_search_generation": 11132,
   "claim_reviews": 40,
@@ -17,14 +17,14 @@
   "performed_local_experiments": 687,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16845,
-    "synapses": 141422,
+    "nodes": 16848,
+    "synapses": 141424,
     "active": 120,
-    "archived_synapses": 64594
+    "archived_synapses": 64622
   },
   "memory": {
-    "episodes": 7251,
-    "claims": 9673,
+    "episodes": 7253,
+    "claims": 9674,
     "stances": 62,
     "interests": 190,
     "associative_comparisons": 6017,
@@ -32,22 +32,22 @@
     "historical_insight_labels": 136
   },
   "knowledge_diagnostics": {
-    "total": 9673,
-    "with_evidence_refs": 8390,
+    "total": 9674,
+    "with_evidence_refs": 8391,
     "without_evidence_refs": 1283,
     "source_claims": 2075,
-    "hypotheses": 7461,
+    "hypotheses": 7462,
     "corroborated_labels": 0,
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 72349,
-    "segments": 2539,
+    "events": 72357,
+    "segments": 2540,
     "compressed_snapshot": true,
     "snapshot_events": 72259
   },
   "migration": "v3_snapshot_and_deltas",
-  "evidence_reviews": 3022,
+  "evidence_reviews": 3023,
   "workspace": [
     {
       "node_id": "concept:6d4cd66a62bfdfa5",
@@ -66,6 +66,14 @@
       "score": 0.8857265364459266
     },
     {
+      "node_id": "concept:e0f895872d65b2528fee",
+      "label": "knowledge",
+      "activation": 1.0,
+      "novelty": 0.038632412594166506,
+      "conflict": 0,
+      "score": 0.870430751400425
+    },
+    {
       "node_id": "concept:6907de2e8144a57274c7",
       "label": "treatise",
       "activation": 1.0,
@@ -82,28 +90,20 @@
       "score": 0.8629847446385144
     },
     {
-      "node_id": "concept:8a514e268afeb37e6364",
-      "label": "waller",
+      "node_id": "concept:7e25fb62e09615e9a42d",
+      "label": "solidarity",
       "activation": 0.46,
-      "novelty": 0.7117437722419929,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.7713708185053381
+      "score": 0.837573205741627
     },
     {
-      "node_id": "concept:3f6f770e71c81930d12e",
-      "label": "degeneration",
+      "node_id": "concept:bf487e25d4996f60ee74",
+      "label": "civilisation",
       "activation": 0.46,
-      "novelty": 0.6896551724137931,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.7654068965517242
-    },
-    {
-      "node_id": "concept:396e9ba2beda7b463589",
-      "label": "regeneration",
-      "activation": 0.46,
-      "novelty": 0.6896551724137931,
-      "conflict": 0,
-      "score": 0.7654068965517242
+      "score": 0.8269064220183486
     }
   ],
   "skills": {
@@ -124,8 +124,8 @@
       "successes": 2365
     },
     "connect": {
-      "attempts": 1749,
-      "successes": 1744
+      "attempts": 1750,
+      "successes": 1745
     },
     "evolve": {
       "attempts": 100,
