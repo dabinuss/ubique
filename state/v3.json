@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-17T20:53:46.303274+00:00",
-  "generation": 11158,
-  "focus": "The Riddle of the Universe",
-  "last_action": "read",
+  "timestamp": "2026-12-17T20:59:04.560300+00:00",
+  "generation": 11159,
+  "focus": "Human Nature and Conduct",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
-  "last_provider": "gemini",
+  "last_action_detail": "nrem consolidation",
+  "last_provider": null,
   "last_provider_generation": 11158,
   "last_search_generation": 11155,
   "last_successful_search_generation": 11155,
@@ -17,10 +17,10 @@
   "performed_local_experiments": 688,
   "belief_revisions": 0,
   "cortex": {
-    "nodes": 16853,
+    "nodes": 16855,
     "synapses": 141501,
     "active": 120,
-    "archived_synapses": 64503
+    "archived_synapses": 64451
   },
   "memory": {
     "episodes": 7257,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 72442,
+    "events": 72447,
     "segments": 2543,
     "compressed_snapshot": true,
     "snapshot_events": 72422
@@ -49,14 +49,6 @@
   "migration": "v3_snapshot_and_deltas",
   "evidence_reviews": 3024,
   "workspace": [
-    {
-      "node_id": "concept:e0f895872d65b2528fee",
-      "label": "knowledge",
-      "activation": 1.0,
-      "novelty": 0.038632412594166506,
-      "conflict": 0,
-      "score": 0.870430751400425
-    },
     {
       "node_id": "concept:0fc468dc240a979e",
       "label": "collection",
@@ -74,36 +66,44 @@
       "score": 0.8688076985809818
     },
     {
+      "node_id": "concept:3f8b4464a99de3dc8c5c",
+      "label": "religious",
+      "activation": 1.0,
+      "novelty": 0.03205641929796442,
+      "conflict": 0,
+      "score": 0.8686552332104505
+    },
+    {
+      "node_id": "concept:64b218956223eb12d13e",
+      "label": "principles",
+      "activation": 1.0,
+      "novelty": 0.02622950819672131,
+      "conflict": 0,
+      "score": 0.8670819672131147
+    },
+    {
       "node_id": "concept:31e73ca869764686",
       "label": "nature",
       "activation": 1.0,
-      "novelty": 0.007978617305620937,
+      "novelty": 0.007975753708725474,
       "conflict": 0,
-      "score": 0.8621542266725177
+      "score": 0.862153453501356
     },
     {
-      "node_id": "concept:fdebb94ec13f0ed156e2",
-      "label": "dikaiosúnē",
+      "node_id": "concept:eb0b9c61cefd62358850",
+      "label": "charity",
       "activation": 0.46,
-      "novelty": 0.6493506493506493,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.7545246753246754
+      "score": 0.837573205741627
     },
     {
-      "node_id": "concept:abe0ba24dae6eb854ba2",
-      "label": "dialogue",
+      "node_id": "concept:915fdb5b722c5f17ac4b",
+      "label": "impelling",
       "activation": 0.46,
-      "novelty": 0.6134969325153374,
+      "novelty": 0.9569377990430623,
       "conflict": 0,
-      "score": 0.7448441717791412
-    },
-    {
-      "node_id": "concept:e6074ab7de01c38dc724",
-      "label": "πολιτεία",
-      "activation": 0.46,
-      "novelty": 0.6134969325153374,
-      "conflict": 0,
-      "score": 0.7448441717791412
+      "score": 0.837573205741627
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1576
     },
     "consolidate": {
-      "attempts": 2368,
-      "successes": 2368
+      "attempts": 2369,
+      "successes": 2369
     },
     "connect": {
       "attempts": 1752,
