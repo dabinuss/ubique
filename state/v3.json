@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2026-12-17T16:36:32.014292+00:00",
-  "generation": 11155,
-  "focus": "The Republic of Plato",
-  "last_action": "search",
+  "timestamp": "2026-12-17T20:05:47.350776+00:00",
+  "generation": 11156,
+  "focus": "Plato",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Acquired 3 attributable external articles",
+  "last_action_detail": "nrem consolidation",
   "last_provider": null,
   "last_provider_generation": 11152,
   "last_search_generation": 11155,
@@ -20,7 +20,7 @@
     "nodes": 16850,
     "synapses": 141467,
     "active": 120,
-    "archived_synapses": 64497
+    "archived_synapses": 64483
   },
   "memory": {
     "episodes": 7256,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 72422,
+    "events": 72427,
     "segments": 2542,
     "compressed_snapshot": true,
     "snapshot_events": 72422
@@ -49,22 +49,6 @@
   "migration": "v3_snapshot_and_deltas",
   "evidence_reviews": 3024,
   "workspace": [
-    {
-      "node_id": "concept:6d4cd66a62bfdfa5",
-      "label": "expanded",
-      "activation": 1.0,
-      "novelty": 0.6688963210702341,
-      "conflict": 0,
-      "score": 1.0406020066889632
-    },
-    {
-      "node_id": "concept:721048dc35951006",
-      "label": "observations",
-      "activation": 1.0,
-      "novelty": 0.09487666034155598,
-      "conflict": 0,
-      "score": 0.8856166982922202
-    },
     {
       "node_id": "concept:e0f895872d65b2528fee",
       "label": "knowledge",
@@ -74,36 +58,52 @@
       "score": 0.870430751400425
     },
     {
-      "node_id": "concept:6907de2e8144a57274c7",
-      "label": "treatise",
+      "node_id": "concept:0fc468dc240a979e",
+      "label": "collection",
       "activation": 1.0,
-      "novelty": 0.02276348736626451,
+      "novelty": 0.0354295837023915,
       "conflict": 0,
-      "score": 0.8661461415888914
+      "score": 0.8695659875996458
     },
     {
-      "node_id": "concept:8974969f9f1dd713",
-      "label": "without",
+      "node_id": "concept:2331eb33ce2c3766148e",
+      "label": "philosophy",
       "activation": 1.0,
-      "novelty": 0.011049113308656981,
+      "novelty": 0.032621105855488504,
       "conflict": 0,
-      "score": 0.8629832605933374
+      "score": 0.8688076985809818
     },
     {
-      "node_id": "concept:7e25fb62e09615e9a42d",
-      "label": "solidarity",
-      "activation": 0.46,
-      "novelty": 0.7117437722419929,
+      "node_id": "concept:31e73ca869764686",
+      "label": "nature",
+      "activation": 1.0,
+      "novelty": 0.007978617305620937,
       "conflict": 0,
-      "score": 0.7713708185053381
+      "score": 0.8621542266725177
     },
     {
-      "node_id": "concept:bf487e25d4996f60ee74",
-      "label": "civilisation",
+      "node_id": "concept:fdebb94ec13f0ed156e2",
+      "label": "dikaiosúnē",
       "activation": 0.46,
       "novelty": 0.6896551724137931,
       "conflict": 0,
       "score": 0.7654068965517242
+    },
+    {
+      "node_id": "concept:abe0ba24dae6eb854ba2",
+      "label": "dialogue",
+      "activation": 0.46,
+      "novelty": 0.6493506493506493,
+      "conflict": 0,
+      "score": 0.7545246753246754
+    },
+    {
+      "node_id": "concept:e6074ab7de01c38dc724",
+      "label": "πολιτεία",
+      "activation": 0.46,
+      "novelty": 0.6493506493506493,
+      "conflict": 0,
+      "score": 0.7545246753246754
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1576
     },
     "consolidate": {
-      "attempts": 2367,
-      "successes": 2367
+      "attempts": 2368,
+      "successes": 2368
     },
     "connect": {
       "attempts": 1751,
