@@ -1,13 +1,13 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2027-01-01T22:22:56.351086+00:00",
-  "generation": 11203,
-  "focus": "Nicomachean Ethics",
-  "last_action": "experiment",
+  "timestamp": "2027-01-01T22:28:24.974460+00:00",
+  "generation": 11204,
+  "focus": "Eudemian Ethics",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "inconclusive",
-  "last_provider": "gemini",
+  "last_action_detail": "nrem consolidation",
+  "last_provider": null,
   "last_provider_generation": 11203,
   "last_search_generation": 11201,
   "last_successful_search_generation": 11201,
@@ -20,7 +20,7 @@
     "nodes": 16886,
     "synapses": 141923,
     "active": 120,
-    "archived_synapses": 64445
+    "archived_synapses": 64397
   },
   "memory": {
     "episodes": 7275,
@@ -41,8 +41,8 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 72755,
-    "segments": 2556,
+    "events": 72760,
+    "segments": 2557,
     "compressed_snapshot": true,
     "snapshot_events": 72745
   },
@@ -77,33 +77,33 @@
       "node_id": "concept:7d4c68fe724cd29f97c7",
       "label": "νικομάχεια",
       "activation": 0.46,
-      "novelty": 0.8810572687224669,
+      "novelty": 0.8474576271186441,
       "conflict": 0,
-      "score": 0.8170854625550661
+      "score": 0.8080135593220339
     },
     {
       "node_id": "concept:7477f0157214d9d3c576",
       "label": "ēthika",
       "activation": 0.46,
-      "novelty": 0.8810572687224669,
+      "novelty": 0.8474576271186441,
       "conflict": 0,
-      "score": 0.8170854625550661
+      "score": 0.8080135593220339
     },
     {
       "node_id": "concept:2daea19e278da81d7764",
       "label": "nikomacheia",
       "activation": 0.46,
-      "novelty": 0.8810572687224669,
+      "novelty": 0.8474576271186441,
       "conflict": 0,
-      "score": 0.8170854625550661
+      "score": 0.8080135593220339
     },
     {
       "node_id": "concept:6c6eb66c9209fad87589",
       "label": "ἠθικὰ",
       "activation": 0.46,
-      "novelty": 0.8474576271186441,
+      "novelty": 0.8163265306122448,
       "conflict": 0,
-      "score": 0.8080135593220339
+      "score": 0.7996081632653061
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1584
     },
     "consolidate": {
-      "attempts": 2381,
-      "successes": 2381
+      "attempts": 2382,
+      "successes": 2382
     },
     "connect": {
       "attempts": 1761,
