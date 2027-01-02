@@ -1,12 +1,12 @@
 {
   "version": 3,
   "architecture": "neurocognitive-v3",
-  "timestamp": "2027-01-02T10:59:22.052133+00:00",
-  "generation": 11228,
-  "focus": "Human Nature and Conduct",
-  "last_action": "read",
+  "timestamp": "2027-01-02T11:04:40.746889+00:00",
+  "generation": 11229,
+  "focus": "The Nature of Man: Studies in Optimistic Philosophy",
+  "last_action": "consolidate",
   "last_action_success": true,
-  "last_action_detail": "Read 8000 source characters",
+  "last_action_detail": "nrem consolidation",
   "last_provider": null,
   "last_provider_generation": 11226,
   "last_search_generation": 11224,
@@ -20,7 +20,7 @@
     "nodes": 16901,
     "synapses": 142066,
     "active": 120,
-    "archived_synapses": 64490
+    "archived_synapses": 64430
   },
   "memory": {
     "episodes": 7284,
@@ -41,7 +41,7 @@
     "disputed_or_rejected": 0
   },
   "journal": {
-    "events": 72928,
+    "events": 72933,
     "segments": 2564,
     "compressed_snapshot": true,
     "snapshot_events": 72907
@@ -66,6 +66,14 @@
       "score": 0.883146163737677
     },
     {
+      "node_id": "concept:31e73ca869764686",
+      "label": "nature",
+      "activation": 1.0,
+      "novelty": 0.007921733275240622,
+      "conflict": 0,
+      "score": 0.8621388679843149
+    },
+    {
       "node_id": "concept:1c48f6310f1c849b4ac3",
       "label": "mind",
       "activation": 1.0,
@@ -74,36 +82,28 @@
       "score": 0.8616924185915318
     },
     {
-      "node_id": "concept:4748d4c802a775e8db9a",
-      "label": "walter",
+      "node_id": "concept:9f242f2407768374fbc4",
+      "label": "explains",
       "activation": 0.46,
-      "novelty": 0.8474576271186441,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.8080135593220339
+      "score": 0.8269064220183486
     },
     {
-      "node_id": "concept:53870b1610f2b17244da",
-      "label": "langer",
+      "node_id": "concept:dbdbe9224e303e08e1cb",
+      "label": "amounting",
       "activation": 0.46,
-      "novelty": 0.8474576271186441,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.8080135593220339
+      "score": 0.8269064220183486
     },
     {
-      "node_id": "concept:121db6618cc2971589a5",
-      "label": "probed",
+      "node_id": "concept:2fa511c3d1dc8915f703",
+      "label": "disquietude",
       "activation": 0.46,
-      "novelty": 0.8474576271186441,
+      "novelty": 0.9174311926605504,
       "conflict": 0,
-      "score": 0.8080135593220339
-    },
-    {
-      "node_id": "concept:aab385da069fe59805b0",
-      "label": "adolf",
-      "activation": 0.46,
-      "novelty": 0.8163265306122448,
-      "conflict": 0,
-      "score": 0.7996081632653061
+      "score": 0.8269064220183486
     }
   ],
   "skills": {
@@ -120,8 +120,8 @@
       "successes": 1588
     },
     "consolidate": {
-      "attempts": 2388,
-      "successes": 2388
+      "attempts": 2389,
+      "successes": 2389
     },
     "connect": {
       "attempts": 1767,
